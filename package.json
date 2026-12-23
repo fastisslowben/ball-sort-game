@@ -1,0 +1,19 @@
+{
+  "name": "color-ball-sort",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4197",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "e2e": "node tests/e2e/verify_all_gates.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#110E37" />
+    <title>Color Ball Sort</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="bg-layer" class="bg-layer" aria-hidden="true">
+        <img id="bg-image" class="bg-image" alt="" decoding="async" />
+        <div id="bg-top-scrim" class="bg-top-scrim"></div>
+      </div>
+      <canvas id="game-canvas" aria-label="Color Ball Sort game board"></canvas>
+      <div id="ui-layer" class="ui-layer"></div>
+      <div id="modal-layer" class="modal-layer"></div>
+      <div id="toast-layer" class="toast-layer" aria-live="polite"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
