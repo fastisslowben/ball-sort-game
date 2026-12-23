@@ -1,0 +1,339 @@
+{
+  "buildSha256": "460726e38824035f88d742e5c7c51090b8bf35e21466bd6381d2f3ccd13ca70a",
+  "browser": "159.0.8154.113",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "offline": true,
+  "transport": "file:",
+  "setup": "Generated, solved prefix via localStorage once per isolated context. Subsequent actions are viewport mouse clicks with real browser time. Audio events are Web Audio scheduling observations.",
+  "checks": [
+    {
+      "name": "question",
+      "seed": 0,
+      "flags": 1,
+      "capacity": 4,
+      "prefixMoves": 0,
+      "from": 0,
+      "to": 5,
+      "flights": 1,
+      "landingsMs": [
+        0
+      ],
+      "reveal": [
+        "0-2"
+      ],
+      "thaw": [],
+      "vine": [],
+      "curtain": [],
+      "impact": null,
+      "events": [
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "pipe_clk",
+        "ball"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "vine",
+      "seed": 0,
+      "flags": 2,
+      "capacity": 4,
+      "prefixMoves": 10,
+      "from": 5,
+      "to": 0,
+      "lockedTap": 4,
+      "flights": 3,
+      "landingsMs": [
+        0,
+        45,
+        90
+      ],
+      "reveal": [],
+      "thaw": [],
+      "vine": [
+        4
+      ],
+      "curtain": [],
+      "impact": {
+        "effect": "EFFECT_stopper",
+        "land": 1376.6,
+        "contact": 1736.6,
+        "frame": 1749.9999999999998
+      },
+      "events": [
+        "invalid_bump",
+        "InvalidLock",
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "ball",
+        "ball",
+        "ball",
+        "vine",
+        "pipe_success",
+        "TubeComplete",
+        "Good"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "curtain",
+      "seed": 0,
+      "flags": 4,
+      "capacity": 4,
+      "prefixMoves": 10,
+      "from": 5,
+      "to": 0,
+      "lockedTap": 4,
+      "flights": 3,
+      "landingsMs": [
+        0,
+        45,
+        90
+      ],
+      "reveal": [],
+      "thaw": [],
+      "vine": [],
+      "curtain": [
+        4
+      ],
+      "impact": {
+        "effect": "EFFECT_stopper",
+        "land": 1327.6999999523164,
+        "contact": 1687.6999999523164,
+        "frame": 1700.9999999523163
+      },
+      "events": [
+        "invalid_bump",
+        "InvalidLock",
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "ball",
+        "ball",
+        "ball",
+        "curtain_open",
+        "pipe_success",
+        "TubeComplete",
+        "Good"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "frozen",
+      "seed": 0,
+      "flags": 8,
+      "capacity": 4,
+      "prefixMoves": 0,
+      "from": 3,
+      "to": 5,
+      "lockedTap": 4,
+      "flights": 3,
+      "landingsMs": [
+        0,
+        45,
+        90
+      ],
+      "reveal": [],
+      "thaw": [
+        {
+          "ballId": "4-3",
+          "prevIce": 2
+        }
+      ],
+      "vine": [],
+      "curtain": [],
+      "impact": null,
+      "events": [
+        "invalid_bump",
+        "InvalidLock",
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "ball",
+        "ball",
+        "ball",
+        "ice_crack"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "cookie",
+      "seed": 2,
+      "flags": 16,
+      "capacity": 4,
+      "prefixMoves": 10,
+      "from": 1,
+      "to": 5,
+      "flights": 2,
+      "landingsMs": [
+        0,
+        45
+      ],
+      "reveal": [],
+      "thaw": [],
+      "vine": [],
+      "curtain": [],
+      "earningsAfterUndoReloadAndRetry": 25,
+      "impact": {
+        "effect": "EFFECT_stopper",
+        "land": 1098.3000000000002,
+        "contact": 1458.3000000000002,
+        "frame": 1466.6000000000001
+      },
+      "events": [
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "ball",
+        "ball",
+        "pipe_success",
+        "TubeComplete",
+        "Excellent",
+        "btnclk",
+        "collect_coin",
+        "btnclk"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "limit",
+      "seed": 0,
+      "flags": 32,
+      "capacity": 4,
+      "prefixMoves": 1,
+      "from": 4,
+      "to": 3,
+      "flights": 1,
+      "landingsMs": [
+        0
+      ],
+      "reveal": [],
+      "thaw": [],
+      "vine": [],
+      "curtain": [],
+      "limitRemaining": 2,
+      "impact": null,
+      "events": [
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "limit_vine_break",
+        "ball"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "magnet",
+      "seed": 0,
+      "flags": 64,
+      "capacity": 4,
+      "prefixMoves": 1,
+      "from": 4,
+      "to": 3,
+      "flights": 3,
+      "landingsMs": [
+        0,
+        580,
+        650
+      ],
+      "reveal": [],
+      "thaw": [],
+      "vine": [],
+      "curtain": [],
+      "magnetBalls": 2,
+      "impact": {
+        "effect": "EFFECT_stopper",
+        "land": 1636.502,
+        "contact": 1996.502,
+        "frame": 1999.9020000000003
+      },
+      "events": [
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "ball",
+        "magnet",
+        "pipe_success",
+        "TubeComplete"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "tall-6",
+      "seed": 0,
+      "flags": 0,
+      "capacity": 6,
+      "prefixMoves": 10,
+      "from": 2,
+      "to": 5,
+      "flights": 5,
+      "landingsMs": [
+        0,
+        45,
+        90,
+        135,
+        180
+      ],
+      "reveal": [],
+      "thaw": [],
+      "vine": [],
+      "curtain": [],
+      "impact": null,
+      "events": [
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "ball",
+        "ball",
+        "ball",
+        "ball",
+        "ball"
+      ],
+      "undoRestoredBoard": true
+    },
+    {
+      "name": "tall-8",
+      "seed": 0,
+      "flags": 0,
+      "capacity": 8,
+      "prefixMoves": 16,
+      "from": 0,
+      "to": 5,
+      "flights": 7,
+      "landingsMs": [
+        0,
+        45,
+        90,
+        135,
+        180,
+        225,
+        270
+      ],
+      "reveal": [],
+      "thaw": [],
+      "vine": [],
+      "curtain": [],
+      "impact": null,
+      "events": [
+        "pipe_clk",
+        "SelectTube",
+        "pipe_clk",
+        "ball",
+        "ball",
+        "ball",
+        "ball",
+        "ball",
+        "ball",
+        "ball"
+      ],
+      "undoRestoredBoard": true
+    }
+  ],
+  "issues": [],
+  "ok": true
+}

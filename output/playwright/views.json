@@ -1,0 +1,841 @@
+{
+  "buildSha256": "460726e38824035f88d742e5c7c51090b8bf35e21466bd6381d2f3ccd13ca70a",
+  "browser": "159.0.8154.113",
+  "screens": [
+    {
+      "width": 375,
+      "height": 812,
+      "name": "01-home",
+      "failures": [],
+      "buttons": 5,
+      "tubes": 0,
+      "minHit": null
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "01-home",
+      "failures": [],
+      "buttons": 5,
+      "tubes": 0,
+      "minHit": null
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "01-home",
+      "failures": [],
+      "buttons": 5,
+      "tubes": 0,
+      "minHit": null
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "02-tutorial",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 96.64356278650334,
+      "diameter": 66.19422108664612
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "02-tutorial",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 67.34653894566769,
+      "diameter": 46.12776640114225
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "02-tutorial",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 83.05873017960471,
+      "diameter": 56.88954121890733
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "03-lift",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 83.05873017960471,
+      "diameter": 56.88954121890733
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "03-lift",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 67.34653894566769,
+      "diameter": 46.12776640114225
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "03-lift",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 96.64356278650334,
+      "diameter": 66.19422108664612
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "04-seal",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 83.05873017960471,
+      "diameter": 56.88954121890733
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "04-seal",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 67.34653894566769,
+      "diameter": 46.12776640114225
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "04-seal",
+      "failures": [],
+      "buttons": 7,
+      "tubes": 2,
+      "minHit": 96.64356278650334,
+      "diameter": 66.19422108664612
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "05-win",
+      "failures": [],
+      "buttons": 3,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Beautiful sort!"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "05-win",
+      "failures": [],
+      "buttons": 3,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Beautiful sort!"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "05-win",
+      "failures": [],
+      "buttons": 3,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Beautiful sort!"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "06-home-active",
+      "failures": [],
+      "buttons": 11,
+      "tubes": 0,
+      "minHit": null
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "06-home-active",
+      "failures": [],
+      "buttons": 11,
+      "tubes": 0,
+      "minHit": null
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "06-home-active",
+      "failures": [],
+      "buttons": 11,
+      "tubes": 0,
+      "minHit": null
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "shop",
+      "failures": [],
+      "buttons": 21,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "shop-ball",
+      "failures": [],
+      "buttons": 25,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "shop",
+      "failures": [],
+      "buttons": 21,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "shop",
+      "failures": [],
+      "buttons": 21,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "shop-theme",
+      "failures": [],
+      "buttons": 42,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "shop-ball",
+      "failures": [],
+      "buttons": 25,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "shop-ball",
+      "failures": [],
+      "buttons": 25,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "shop-effect",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "shop-theme",
+      "failures": [],
+      "buttons": 42,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "shop-theme",
+      "failures": [],
+      "buttons": 42,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "shop-effect",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "shop-effect",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon Boutique"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "daily",
+      "failures": [],
+      "buttons": 36,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Daily Challenge"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "daily",
+      "failures": [],
+      "buttons": 36,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Daily Challenge"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "daily",
+      "failures": [],
+      "buttons": 36,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Daily Challenge"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "streak",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Win Streak"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "streak",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Win Streak"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "streak",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Win Streak"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "checkin",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Seven Moons"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "checkin",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Seven Moons"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "checkin",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Seven Moons"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "dayRank",
+      "failures": [],
+      "buttons": 4,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon League"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "dayRank",
+      "failures": [],
+      "buttons": 4,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon League"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "dayRank",
+      "failures": [],
+      "buttons": 4,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon League"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "weekRank",
+      "failures": [],
+      "buttons": 4,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon League"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "weekRank",
+      "failures": [],
+      "buttons": 4,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon League"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "weekRank",
+      "failures": [],
+      "buttons": 4,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Moon League"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "wheel",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Lucky Orbit"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "wheel",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Lucky Orbit"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "wheel",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Lucky Orbit"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "settings",
+      "failures": [],
+      "buttons": 13,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Settings"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "lab",
+      "failures": [],
+      "buttons": 31,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Play lab"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "settings",
+      "failures": [],
+      "buttons": 13,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Settings"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "settings",
+      "failures": [],
+      "buttons": 13,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Settings"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "lab",
+      "failures": [],
+      "buttons": 31,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Play lab"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "lab",
+      "failures": [],
+      "buttons": 31,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "Play lab"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "five",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 5,
+      "minHit": 110.592,
+      "diameter": 75.74794520547945
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "five",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 5,
+      "minHit": 70.5,
+      "diameter": 48.28767123287671
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "five",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 5,
+      "minHit": 67.67999999999999,
+      "diameter": 46.35616438356164
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "fourteen",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 14,
+      "minHit": 59.815538655685444,
+      "diameter": 40.969547024442086
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "fourteen",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 14,
+      "minHit": 48.34285714285714,
+      "diameter": 33.11154598825832
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "fourteen",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 14,
+      "minHit": 50.357142857142854,
+      "diameter": 34.49119373776909
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "fifteen",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 15,
+      "minHit": 59.815538655685444,
+      "diameter": 40.969547024442086
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "shuffle",
+      "failures": [],
+      "buttons": 6,
+      "tubes": 15,
+      "minHit": 59.815538655685444,
+      "diameter": 40.969547024442086
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "fifteen",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 15,
+      "minHit": 42.3,
+      "diameter": 28.972602739726025
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "fifteen",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 15,
+      "minHit": 44.0625,
+      "diameter": 30.179794520547947
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "shuffle",
+      "failures": [],
+      "buttons": 6,
+      "tubes": 15,
+      "minHit": 42.3,
+      "diameter": 28.972602739726025
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "shuffle",
+      "failures": [],
+      "buttons": 6,
+      "tubes": 15,
+      "minHit": 44.0625,
+      "diameter": 30.179794520547947
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "six-high",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 12,
+      "minHit": 44.92132631683958,
+      "diameter": 30.76803172386273
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "six-high",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 12,
+      "minHit": 44,
+      "diameter": 25.419306165203512
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "six-high",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 12,
+      "minHit": 51.440093774940145,
+      "diameter": 35.23294094173983
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "eight-high",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 14,
+      "minHit": 44,
+      "diameter": 24.634085463258785
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "eight-high",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 14,
+      "minHit": 44,
+      "diameter": 21.981080271565496
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "eight-high",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 14,
+      "minHit": 44,
+      "diameter": 28.208865814696484
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "mint-patterns",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 10,
+      "minHit": 59.815538655685444,
+      "diameter": 40.969547024442086
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "mint-patterns",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 10,
+      "minHit": 49.41718417906483,
+      "diameter": 33.84738642401701
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "mint-patterns",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 10,
+      "minHit": 68.49568278427205,
+      "diameter": 46.91485122210415
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "modifiers",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 15,
+      "minHit": 59.815538655685444,
+      "diameter": 40.969547024442086
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "rules",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "How to play"
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "modifiers",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 15,
+      "minHit": 44.0625,
+      "diameter": 30.179794520547947
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "modifiers",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 15,
+      "minHit": 42.3,
+      "diameter": 28.972602739726025
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "name": "water",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 9,
+      "minHit": 59.815538655685444,
+      "diameter": 40.969547024442086
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "rules",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "How to play"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "rules",
+      "failures": [],
+      "buttons": 2,
+      "tubes": 0,
+      "minHit": null,
+      "modal": "How to play"
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "name": "water",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 9,
+      "minHit": 49.41718417906483,
+      "diameter": 33.84738642401701
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "name": "water",
+      "failures": [],
+      "buttons": 8,
+      "tubes": 9,
+      "minHit": 68.49568278427205,
+      "diameter": 46.91485122210415
+    }
+  ],
+  "errors": []
+}

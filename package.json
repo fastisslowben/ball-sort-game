@@ -1,0 +1,29 @@
+{
+  "name": "lunar-marblery",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "test": "tsx --test tests/*.test.ts",
+    "e2e": "tsx tests/play.ts",
+    "views": "tsx tests/views.ts",
+    "activities": "tsx tests/activities.ts",
+    "variants": "tsx tests/variants.ts",
+    "lab": "tsx tests/lab.ts",
+    "full": "FULL_CATALOG=1 RENDER_QA=1 npm test",
+    "audio": "node scripts/audio-check.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "playwright": "^1.55.0",
+    "prettier": "^3.6.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.0",
+    "vite-plugin-singlefile": "^2.3.0"
+  }
+}

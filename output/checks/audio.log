@@ -1,0 +1,215 @@
+{
+  "browser": "159.0.8154.113",
+  "errors": [],
+  "initial": {
+    "sound": true,
+    "music": true,
+    "vibration": true,
+    "state": "running",
+    "paused": false,
+    "ducked": false,
+    "decoded": [
+      "Good",
+      "Amazing",
+      "Excellent",
+      "Unbelievable",
+      "Perfect",
+      "piano"
+    ],
+    "failed": [],
+    "musicGain": 0.3199999928474426,
+    "active": 0,
+    "voices": 0,
+    "pitch": 1,
+    "events": []
+  },
+  "musicPeak": 0.07516852766275406,
+  "piano": {
+    "start": 0.032,
+    "duration": 140,
+    "rate": 1,
+    "loop": true,
+    "channels": 1
+  },
+  "duck": 0.09000000357627869,
+  "paused": {
+    "sound": true,
+    "music": true,
+    "vibration": true,
+    "state": "suspended",
+    "paused": true,
+    "ducked": true,
+    "decoded": [
+      "Good",
+      "Amazing",
+      "Excellent",
+      "Unbelievable",
+      "Perfect",
+      "piano"
+    ],
+    "failed": [],
+    "musicGain": 0,
+    "active": 0,
+    "voices": 0,
+    "pitch": 1,
+    "events": []
+  },
+  "silent": 0,
+  "played": [
+    {
+      "start": 1.0186666666666666,
+      "duration": 0.06,
+      "rate": 1,
+      "loop": false,
+      "channels": 1
+    },
+    {
+      "start": 1.072,
+      "duration": 0.06,
+      "rate": 1.0449999570846558,
+      "loop": false,
+      "channels": 1
+    },
+    {
+      "start": 1.1253333333333333,
+      "duration": 0.06,
+      "rate": 1.090000033378601,
+      "loop": false,
+      "channels": 1
+    },
+    {
+      "start": 1.1733333333333333,
+      "duration": 0.06,
+      "rate": 1.1349999904632568,
+      "loop": false,
+      "channels": 1
+    }
+  ],
+  "voicePeak": 0.8100847601890564,
+  "spoken": [
+    {
+      "start": 1.2266666666666666,
+      "duration": 0.5227708333333333,
+      "rate": 1,
+      "loop": false,
+      "channels": 1,
+      "stop": 1.4053333333333333
+    },
+    {
+      "start": 1.4053333333333333,
+      "duration": 0.922,
+      "rate": 1,
+      "loop": false,
+      "channels": 1,
+      "stop": 1.5226666666666666
+    },
+    {
+      "start": 1.5226666666666666,
+      "duration": 0.8751458333333333,
+      "rate": 1,
+      "loop": false,
+      "channels": 1,
+      "stop": 1.6506666666666667
+    },
+    {
+      "start": 1.6506666666666667,
+      "duration": 1.0449583333333334,
+      "rate": 1,
+      "loop": false,
+      "channels": 1,
+      "stop": 1.7733333333333334
+    },
+    {
+      "start": 1.7733333333333334,
+      "duration": 0.8483333333333334,
+      "rate": 1,
+      "loop": false,
+      "channels": 1,
+      "stop": 1.8506666666666667
+    }
+  ],
+  "muted": {
+    "peak": 0,
+    "count": 10,
+    "debug": {
+      "sound": false,
+      "music": false,
+      "vibration": false,
+      "state": "running",
+      "paused": false,
+      "ducked": false,
+      "decoded": [
+        "Good",
+        "Amazing",
+        "Excellent",
+        "Unbelievable",
+        "Perfect",
+        "piano"
+      ],
+      "failed": [],
+      "musicGain": 0,
+      "active": 0,
+      "voices": 0,
+      "pitch": 1.135,
+      "events": [
+        {
+          "name": "ball",
+          "at": 2205.899999976158,
+          "pitch": 1,
+          "volume": 1
+        },
+        {
+          "name": "ball",
+          "at": 2260.899999976158,
+          "pitch": 1.045,
+          "volume": 1
+        },
+        {
+          "name": "ball",
+          "at": 2310.5,
+          "pitch": 1.09,
+          "volume": 1
+        },
+        {
+          "name": "ball",
+          "at": 2361.099999964237,
+          "pitch": 1.135,
+          "volume": 1
+        },
+        {
+          "name": "Good",
+          "at": 2411.2999999523163,
+          "pitch": 1,
+          "volume": 0.9
+        },
+        {
+          "name": "Amazing",
+          "at": 2550.5,
+          "pitch": 1,
+          "volume": 0.9
+        },
+        {
+          "name": "Excellent",
+          "at": 2672.5,
+          "pitch": 1,
+          "volume": 0.9
+        },
+        {
+          "name": "Unbelievable",
+          "at": 2795.699999988079,
+          "pitch": 1,
+          "volume": 0.9
+        },
+        {
+          "name": "Perfect",
+          "at": 2918.099999964237,
+          "pitch": 1,
+          "volume": 0.9
+        }
+      ]
+    }
+  },
+  "afterResume": 0,
+  "busy": 12,
+  "final": 0
+}

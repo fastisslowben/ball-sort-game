@@ -1,0 +1,387 @@
+
+> lunar-marblery@1.0.0 full
+> FULL_CATALOG=1 RENDER_QA=1 npm test
+
+
+> lunar-marblery@1.0.0 test
+> tsx --test tests/*.test.ts
+
+TAP version 13
+# Subtest: 14 operation and milestone cues plus magnet are distinct, bounded 44.1 kHz mono samples
+ok 1 - 14 operation and milestone cues plus magnet are distinct, bounded 44.1 kHz mono samples
+  ---
+  duration_ms: 135.352292
+  type: 'test'
+  ...
+# Subtest: landings climb by .045 every 45 ms up to 1.315, reset strictly after 1.5 s
+ok 2 - landings climb by .045 every 45 ms up to 1.315, reset strictly after 1.5 s
+  ---
+  duration_ms: 0.100958
+  type: 'test'
+  ...
+# Subtest: six haptic patterns in ms
+ok 3 - six haptic patterns in ms
+  ---
+  duration_ms: 0.144667
+  type: 'test'
+  ...
+# Subtest: embedded recordings have 48 kHz mono MPEG frames and no ID3 tags
+ok 4 - embedded recordings have 48 kHz mono MPEG frames and no ID3 tags
+  ---
+  duration_ms: 0.940959
+  type: 'test'
+  ...
+# Subtest: settlement: replay after serialized reload cannot pay twice, skips and modes have separate effects
+ok 5 - settlement: replay after serialized reload cannot pay twice, skips and modes have separate effects
+  ---
+  duration_ms: 0.894541
+  type: 'test'
+  ...
+# Subtest: streak: next level magnet at three, warn only after four net moves, penalty suppresses neither future play nor skip
+ok 6 - streak: next level magnet at three, warn only after four net moves, penalty suppresses neither future play nor skip
+  ---
+  duration_ms: 0.577334
+  type: 'test'
+  ...
+# Subtest: daily crowns: leap February, four milestones, invalid dates, repeated date and repeated session
+ok 7 - daily crowns: leap February, four milestones, invalid dates, repeated date and repeated session
+  ---
+  duration_ms: 0.853958
+  type: 'test'
+  ...
+# Subtest: daily checks: one check per local day including a DST transition, reward once, reset after day 7
+ok 8 - daily checks: one check per local day including a DST transition, reward once, reset after day 7
+  ---
+  duration_ms: 0.746834
+  type: 'test'
+  ...
+# Subtest: restore: one or two missed days, grant before or after today’s first win, forfeit and expiry
+ok 9 - restore: one or two missed days, grant before or after today’s first win, forfeit and expiry
+  ---
+  duration_ms: 8.702416
+  type: 'test'
+  ...
+# Subtest: wheel: eight weighted segments, rare conversion, one free and three verified ads, day rollover
+ok 10 - wheel: eight weighted segments, rare conversion, one free and three verified ads, day rollover
+  ---
+  duration_ms: 0.415542
+  type: 'test'
+  ...
+# Subtest: daily race: 49 rivals, 30 minute slots, four-slot idle limit and deterministic catch-up across reload
+ok 11 - daily race: 49 rivals, 30 minute slots, four-slot idle limit and deterministic catch-up across reload
+  ---
+  duration_ms: 1.436292
+  type: 'test'
+  ...
+# Subtest: weekly race: 56 slots per Monday, tier ranges and factor bounds, promotion, demotion, no duplicate payouts
+ok 12 - weekly race: 56 slots per Monday, tier ranges and factor bounds, promotion, demotion, no duplicate payouts
+  ---
+  duration_ms: 7.748666
+  type: 'test'
+  ...
+# Subtest: season close: exact payout and promotion boundaries for daily and weekly ranks in all tiers
+ok 13 - season close: exact payout and promotion boundaries for daily and weekly ranks in all tiers
+  ---
+  duration_ms: 3.783875
+  type: 'test'
+  ...
+# Subtest: daily chase: single-step increments follow ability bands and the leader normally keeps a narrow lead
+ok 14 - daily chase: single-step increments follow ability bands and the leader normally keeps a narrow lead
+  ---
+  duration_ms: 14.323125
+  type: 'test'
+  ...
+# Subtest: Tutorial instruction and pointing hand remain clear at 360x640
+ok 15 - Tutorial instruction and pointing hand remain clear at 360x640
+  ---
+  duration_ms: 0.651875
+  type: 'test'
+  ...
+# Subtest: Tube envelopes including projected lift and hit targets at 360x640
+ok 16 - Tube envelopes including projected lift and hit targets at 360x640
+  ---
+  duration_ms: 10.101542
+  type: 'test'
+  ...
+# Subtest: Tutorial instruction and pointing hand remain clear at 375x812
+ok 17 - Tutorial instruction and pointing hand remain clear at 375x812
+  ---
+  duration_ms: 0.063958
+  type: 'test'
+  ...
+# Subtest: Tube envelopes including projected lift and hit targets at 375x812
+ok 18 - Tube envelopes including projected lift and hit targets at 375x812
+  ---
+  duration_ms: 3.6685
+  type: 'test'
+  ...
+# Subtest: Tutorial instruction and pointing hand remain clear at 1024x768
+ok 19 - Tutorial instruction and pointing hand remain clear at 1024x768
+  ---
+  duration_ms: 0.06125
+  type: 'test'
+  ...
+# Subtest: Tube envelopes including projected lift and hit targets at 1024x768
+ok 20 - Tube envelopes including projected lift and hit targets at 1024x768
+  ---
+  duration_ms: 1.472458
+  type: 'test'
+  ...
+# Subtest: Tutorial instruction and pointing hand remain clear at 1180x820
+ok 21 - Tutorial instruction and pointing hand remain clear at 1180x820
+  ---
+  duration_ms: 0.039458
+  type: 'test'
+  ...
+# Subtest: Tube envelopes including projected lift and hit targets at 1180x820
+ok 22 - Tube envelopes including projected lift and hit targets at 1180x820
+  ---
+  duration_ms: 7.713458
+  type: 'test'
+  ...
+# Subtest: Partial extra tubes retain floor, all optical colour IDs are stable
+ok 23 - Partial extra tubes retain floor, all optical colour IDs are stable
+  ---
+  duration_ms: 0.807791
+  type: 'test'
+  ...
+# 12:56:03 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+# Port 5173 is in use, trying another one...
+# Chromium Canvas QA {"frames":106,"maxPaintMs":0.9000000357627869,"skinRGBDelta":[266,219,266,266,266,221,266,266,265,221,265,266,265,220,265,266],"contacts":[{"effect":"EFFECT_none","land":265,"contact":465,"frame":465},{"effect":"EFFECT_stopper","land":265,"contact":625,"frame":625},{"effect":"EFFECT_candle","land":265,"contact":625,"frame":625}],"finalPools":{"confetti":{"live":0,"size":96,"limit":240},"spark":{"live":0,"size":66,"limit":160},"stars":{"live":0,"size":12,"limit":24},"praise":{"live":0,"size":4,"limit":8},"timing":{"effect":"EFFECT_stopper","land":341,"contact":701,"frame":711.6999999880791}}}
+# Subtest: Canvas flight, impact timing, pool lifetime and three-pair frame budget
+ok 24 - Canvas flight, impact timing, pool lifetime and three-pair frame budget
+  ---
+  duration_ms: 4924.695416
+  type: 'test'
+  ...
+# Subtest: Opening puzzles have optimal lengths 1, 7, 10 and 10
+ok 25 - Opening puzzles have optimal lengths 1, 7, 10 and 10
+  ---
+  duration_ms: 28.089208
+  type: 'test'
+  ...
+# Subtest: First 100 levels plus milestones, late and unbounded play all solve by legal replay
+ok 26 - First 100 levels plus milestones, late and unbounded play all solve by legal replay
+  ---
+  duration_ms: 274.340958
+  type: 'test'
+  ...
+# Subtest: All 17 top-down mask patterns restore exact first, second and bottom slot positions
+ok 27 - All 17 top-down mask patterns restore exact first, second and bottom slot positions
+  ---
+  duration_ms: 7.046333
+  type: 'test'
+  ...
+# Subtest: Four vine milestones and all 128 flag combinations solve with their assigned modifiers
+ok 28 - Four vine milestones and all 128 flag combinations solve with their assigned modifiers
+  ---
+  duration_ms: 370.215
+  type: 'test'
+  ...
+# Subtest: Calendar difficulty follows local day with identical boards across progression. Water preserves gameplay.
+ok 29 - Calendar difficulty follows local day with identical boards across progression. Water preserves gameplay.
+  ---
+  duration_ms: 8.27575
+  type: 'test'
+  ...
+# Subtest: Feature requests keep their depth and explicit dimensions even on a tutorial level
+ok 30 - Feature requests keep their depth and explicit dimensions even on a tutorial level
+  ---
+  duration_ms: 2.344
+  type: 'test'
+  ...
+# Subtest: Full offline catalog replay with and without streak magnets
+ok 31 - Full offline catalog replay with and without streak magnets
+  ---
+  duration_ms: 41566.625833
+  type: 'test'
+  ...
+# Subtest: BallSortSolver §3.1 — all five example candidates, ties, and both specified prunings
+ok 32 - BallSortSolver §3.1 — all five example candidates, ties, and both specified prunings
+  ---
+  duration_ms: 4.621542
+  type: 'test'
+  ...
+# Subtest: ScoreMove §3.1 — raw capacity formula vs actual seal on a mixed destination
+ok 33 - ScoreMove §3.1 — raw capacity formula vs actual seal on a mixed destination
+  ---
+  duration_ms: 0.109417
+  type: 'test'
+  ...
+# Subtest: Selection, top-first grouping, full mixed and partial helper tubes
+ok 34 - Selection, top-first grouping, full mixed and partial helper tubes
+  ---
+  duration_ms: 0.229958
+  type: 'test'
+  ...
+# Subtest: Question reveal, thaw, limited export and one lock of each type are atomic
+ok 35 - Question reveal, thaw, limited export and one lock of each type are atomic
+  ---
+  duration_ms: 0.28775
+  type: 'test'
+  ...
+# Subtest: Frozen top cannot export, pure relocation is useful while other balls thaw
+ok 36 - Frozen top cannot export, pure relocation is useful while other balls thaw
+  ---
+  duration_ms: 0.075375
+  type: 'test'
+  ...
+# Subtest: A completed tube releases a previously exhausted outlet
+ok 37 - A completed tube releases a previously exhausted outlet
+  ---
+  duration_ms: 0.0625
+  type: 'test'
+  ...
+# Subtest: Magnet pulls buried balls with original slots and never removes locked or icy balls
+ok 38 - Magnet pulls buried balls with original slots and never removes locked or icy balls
+  ---
+  duration_ms: 0.255541
+  type: 'test'
+  ...
+# Subtest: ShuffleRules keep ice in place and prefer a changed exportable order
+ok 39 - ShuffleRules keep ice in place and prefer a changed exportable order
+  ---
+  duration_ms: 0.191417
+  type: 'test'
+  ...
+# Subtest: ShuffleRules preserve an exportable top if necessary and fall back when none is possible
+ok 40 - ShuffleRules preserve an exportable top if necessary and fall back when none is possible
+  ---
+  duration_ms: 0.231
+  type: 'test'
+  ...
+# Subtest: Exact and canonical keys encode local state and permute only ordinary tubes
+ok 41 - Exact and canonical keys encode local state and permute only ordinary tubes
+  ---
+  duration_ms: 0.4215
+  type: 'test'
+  ...
+# Subtest: BallSortSolver replays, caches defensively, prunes direct reversals and respects reduced budgets
+ok 42 - BallSortSolver replays, caches defensively, prunes direct reversals and respects reduced budgets
+  ---
+  duration_ms: 0.215084
+  type: 'test'
+  ...
+# Subtest: BallSortSolver distinguishes no legal move, exhaustion and interrupted work
+ok 43 - BallSortSolver distinguishes no legal move, exhaustion and interrupted work
+  ---
+  duration_ms: 27.925667
+  type: 'test'
+  ...
+# Subtest: BallSortSolver agrees with unpruned traversal on every two-color 4+4 initial deal and six modifier cases
+ok 44 - BallSortSolver agrees with unpruned traversal on every two-color 4+4 initial deal and six modifier cases
+  ---
+  duration_ms: 34.393375
+  type: 'test'
+  ...
+# Subtest: Wardrobe has 76 distinct IDs, preview recipes and valid prices / thresholds
+ok 45 - Wardrobe has 76 distinct IDs, preview recipes and valid prices / thresholds
+  ---
+  duration_ms: 0.929833
+  type: 'test'
+  ...
+# Subtest: Four slots mix independently, with ownership before tier, ad and coin gates
+ok 46 - Four slots mix independently, with ownership before tier, ad and coin gates
+  ---
+  duration_ms: 0.115167
+  type: 'test'
+  ...
+# Subtest: Contrast for all theme recipes at top and middle including amber and mint protection
+ok 47 - Contrast for all theme recipes at top and middle including amber and mint protection
+  ---
+  duration_ms: 0.778083
+  type: 'test'
+  ...
+# Subtest: BehavioralFeedbackRules: tutorial, progress and step gates, 3-step inclusivity, 5+ and reset
+ok 48 - BehavioralFeedbackRules: tutorial, progress and step gates, 3-step inclusivity, 5+ and reset
+  ---
+  duration_ms: 0.757541
+  type: 'test'
+  ...
+# Subtest: IadsConfigV2: first Next after six, Replay after five, strict 60s interstitial cooldown
+ok 49 - IadsConfigV2: first Next after six, Replay after five, strict 60s interstitial cooldown
+  ---
+  duration_ms: 3.39675
+  type: 'test'
+  ...
+# Subtest: IadsConfigV2: reward after five clears no ad history, 30s and 59.999s blocked; remove-ads
+ok 50 - IadsConfigV2: reward after five clears no ad history, 30s and 59.999s blocked; remove-ads
+  ---
+  duration_ms: 0.792375
+  type: 'test'
+  ...
+# Subtest: SaveMigration: v1 → v2 → v3 preserves old counts, selected premium theme, unlocks and manual config
+ok 51 - SaveMigration: v1 → v2 → v3 preserves old counts, selected premium theme, unlocks and manual config
+  ---
+  duration_ms: 3.42125
+  type: 'test'
+  ...
+# Subtest: SaveMigration: v2 keeps nested values while default changes honor manual flags
+ok 52 - SaveMigration: v2 keeps nested values while default changes honor manual flags
+  ---
+  duration_ms: 1.051292
+  type: 'test'
+  ...
+# Subtest: SaveMigration: invalid leaderboard periods, bad date labels and impossible dates are isolated
+ok 53 - SaveMigration: invalid leaderboard periods, bad date labels and impossible dates are isolated
+  ---
+  duration_ms: 0.308166
+  type: 'test'
+  ...
+# Subtest: SaveMigration: malformed input falls back; valid board, result and turns survive reload
+ok 54 - SaveMigration: malformed input falls back; valid board, result and turns survive reload
+  ---
+  duration_ms: 1.320833
+  type: 'test'
+  ...
+# Subtest: SaveMigration: one-time migration, explicit switches restored after restart, memory fallback
+ok 55 - SaveMigration: one-time migration, explicit switches restored after restart, memory fallback
+  ---
+  duration_ms: 0.66925
+  type: 'test'
+  ...
+# Subtest: DifficultyAssist: valid replays, same-level lock, local midnight, 300s cooldown and change cursor
+ok 56 - DifficultyAssist: valid replays, same-level lock, local midnight, 300s cooldown and change cursor
+  ---
+  duration_ms: 0.293333
+  type: 'test'
+  ...
+# Subtest: SaveMigration: missing flags normalize to zero for solver and undo across all board snapshots
+ok 57 - SaveMigration: missing flags normalize to zero for solver and undo across all board snapshots
+  ---
+  duration_ms: 1.427334
+  type: 'test'
+  ...
+# Subtest: SaveMigration: invalid packed modifier ranges isolate a run without losing progress
+ok 58 - SaveMigration: invalid packed modifier ranges isolate a run without losing progress
+  ---
+  duration_ms: 0.478625
+  type: 'test'
+  ...
+# Subtest: SaveMigration: incomplete undo metadata clears entire history while keeping board and inventory
+ok 59 - SaveMigration: incomplete undo metadata clears entire history while keeping board and inventory
+  ---
+  duration_ms: 0.570166
+  type: 'test'
+  ...
+# Subtest: SaveMigration: active, parked and calendar sessions accept real dates only
+ok 60 - SaveMigration: active, parked and calendar sessions accept real dates only
+  ---
+  duration_ms: 0.253875
+  type: 'test'
+  ...
+# Subtest: SaveMigration: all seven modifiers retain valid undo history through level 100
+ok 61 - SaveMigration: all seven modifiers retain valid undo history through level 100
+  ---
+  duration_ms: 252.294833
+  type: 'test'
+  ...
+1..61
+# tests 61
+# suites 0
+# pass 61
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 42482.095333

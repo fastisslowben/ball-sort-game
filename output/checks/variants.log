@@ -1,0 +1,13 @@
+
+> lunar-marblery@1.0.0 variants
+> tsx tests/variants.ts
+
+question PASS
+vine PASS
+curtain PASS
+frozen PASS
+cookie PASS
+limit PASS
+magnet PASS
+tall-6 PASS
+tall-8 PASS

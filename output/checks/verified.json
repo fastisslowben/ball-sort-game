@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "sha256": "460726e38824035f88d742e5c7c51090b8bf35e21466bd6381d2f3ccd13ca70a",
+  "bytes": 7123890,
+  "images": 56,
+  "recordings": 6,
+  "reports": {
+    "activities/results": 36,
+    "play/results": 15,
+    "lab/results": 6,
+    "views": 84,
+    "variants/results": 9
+  },
+  "tests": "61",
+  "solverBudget": 200000,
+  "catalogs": {
+    "main": 15099,
+    "tall": 2596,
+    "daily": 840,
+    "volume": 420
+  },
+  "skins": [
+    16,
+    20,
+    37,
+    3
+  ],
+  "feedback": {
+    "start_step": 8,
+    "completion_rate": 0.7,
+    "interval_steps": 3
+  },
+  "ads": {
+    "win_count": 5,
+    "show_gap_s": 60,
+    "rv_offtime": 60,
+    "win_gap": 0,
+    "show_beforenext": true,
+    "game_new": true,
+    "game_replay": true
+  },
+  "tiers": [
+    "Bronze_1",
+    "Silver_1",
+    "Gold_1",
+    "Platinum_1",
+    "Diamond_1",
+    "Master_1"
+  ],
+  "verifiedPalette": [
+    "#F67500",
+    "#5C00B2",
+    "#008D00",
+    "#BB0000",
+    "#838383",
+    "#0045B4",
+    "#E1CB00",
+    "#00B3B3",
+    "#9B0084",
+    "#F47DE4",
+    "#8885ED",
+    "#00472E",
+    "#5B2409"
+  ]
+}

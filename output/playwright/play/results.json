@@ -1,0 +1,231 @@
+{
+  "browser": "159.0.8154.113",
+  "offline": true,
+  "buildSha256": "460726e38824035f88d742e5c7c51090b8bf35e21466bd6381d2f3ccd13ca70a",
+  "checks": [
+    {
+      "label": "Fresh offline game and unavailable shuffle do not charge",
+      "evidence": true
+    },
+    {
+      "label": "Real touch input and first seal, sound requests and render clock",
+      "evidence": {
+        "events": [
+          "btnclk",
+          "btnclk",
+          "pipe_clk",
+          "SelectTube",
+          "pipe_clk",
+          "ball",
+          "pipe_success",
+          "TubeComplete",
+          "Good"
+        ],
+        "timing": {
+          "effect": "EFFECT_stopper",
+          "land": 1653.3,
+          "contact": 2013.3,
+          "frame": 2016.7
+        },
+        "decoded": [
+          "Good",
+          "Amazing",
+          "Excellent",
+          "Unbelievable",
+          "Perfect",
+          "piano"
+        ]
+      }
+    },
+    {
+      "label": "Win, reload, receipt, Next and banner",
+      "evidence": {
+        "coins": 10,
+        "wins": 1
+      }
+    },
+    {
+      "label": "Empty rejected, switch and cancel, drag out",
+      "evidence": true
+    },
+    {
+      "label": "Two simultaneous browser touch contacts, first only",
+      "evidence": true
+    },
+    {
+      "label": "Live board reload, undo and timer",
+      "evidence": {
+        "undo": 4,
+        "elapsed": 2366.5339999999997
+      }
+    },
+    {
+      "label": "Shuffle, locked input, reversible snapshot, consumable retained",
+      "evidence": true
+    },
+    {
+      "label": "Two tube limit and restart",
+      "evidence": true
+    },
+    {
+      "label": "Level two complete via solver path and real clicks",
+      "evidence": [
+        {
+          "from": 0,
+          "to": 2
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 1,
+          "to": 2
+        },
+        {
+          "from": 0,
+          "to": 1
+        },
+        {
+          "from": 2,
+          "to": 0
+        },
+        {
+          "from": 0,
+          "to": 2
+        },
+        {
+          "from": 1,
+          "to": 0
+        },
+        {
+          "from": 2,
+          "to": 1
+        }
+      ]
+    },
+    {
+      "label": "Manual audio, music, vibration, glyph and water controls persist, silent play and resume",
+      "evidence": true
+    },
+    {
+      "label": "Three pairs in flight together, 45 ms stagger",
+      "evidence": {
+        "now": 2249.9339999999997,
+        "flights": [
+          {
+            "from": 0,
+            "to": 1,
+            "start": 2249.9339999999997,
+            "arcStart": 2249.9339999999997,
+            "arc": 120,
+            "end": 2469.9339999999997
+          },
+          {
+            "from": 0,
+            "to": 1,
+            "start": 2249.9339999999997,
+            "arcStart": 2294.9339999999997,
+            "arc": 120,
+            "end": 2514.9339999999997
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "start": 2249.9339999999997,
+            "arcStart": 2249.9339999999997,
+            "arc": 120,
+            "end": 2469.9339999999997
+          },
+          {
+            "from": 2,
+            "to": 3,
+            "start": 2249.9339999999997,
+            "arcStart": 2294.9339999999997,
+            "arc": 120,
+            "end": 2514.9339999999997
+          },
+          {
+            "from": 4,
+            "to": 5,
+            "start": 2249.9339999999997,
+            "arcStart": 2249.9339999999997,
+            "arc": 120,
+            "end": 2469.9339999999997
+          },
+          {
+            "from": 4,
+            "to": 5,
+            "start": 2249.9339999999997,
+            "arcStart": 2294.9339999999997,
+            "arc": 120,
+            "end": 2514.9339999999997
+          }
+        ]
+      }
+    },
+    {
+      "label": "All five praise calls, rising pitch",
+      "evidence": {
+        "calls": [
+          {
+            "name": "Good",
+            "at": 5106.900000035763,
+            "pitch": 1,
+            "volume": 0.9
+          },
+          {
+            "name": "Amazing",
+            "at": 5107,
+            "pitch": 1,
+            "volume": 0.9
+          },
+          {
+            "name": "Excellent",
+            "at": 5107,
+            "pitch": 1,
+            "volume": 0.9
+          },
+          {
+            "name": "Unbelievable",
+            "at": 5957,
+            "pitch": 1,
+            "volume": 0.9
+          },
+          {
+            "name": "Perfect",
+            "at": 6790.200000047684,
+            "pitch": 1,
+            "volume": 0.9
+          }
+        ],
+        "pitch": [
+          1,
+          1.045,
+          1.09,
+          1.135,
+          1.18,
+          1.225
+        ]
+      }
+    },
+    {
+      "label": "Undo and seal again",
+      "evidence": true
+    },
+    {
+      "label": "Immediate and delayed dead ends, pulse, tip, rescue dialog and add",
+      "evidence": true
+    },
+    {
+      "label": "Legacy save migrated twice safely",
+      "evidence": {
+        "version": 3,
+        "level": 21,
+        "coins": 429,
+        "skin": "THEME_2"
+      }
+    }
+  ],
+  "issues": []
+}

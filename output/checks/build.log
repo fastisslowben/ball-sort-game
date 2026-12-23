@@ -1,0 +1,25 @@
+
+up to date in 151ms
+
+> lunar-marblery@1.0.0 typecheck
+> tsc --noEmit
+
+
+> lunar-marblery@1.0.0 build
+> npm run typecheck && vite build
+
+
+> lunar-marblery@1.0.0 typecheck
+> tsc --noEmit
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 84 modules transformed.
+rendering chunks...
+[plugin vite:singlefile]
+
+[plugin vite:singlefile] Inlining: index-DznDO4tF.js
+[plugin vite:singlefile] Inlining: style-BP_cgCoU.css
+computing gzip size...
+dist/index.html  7,123.89 kB │ gzip: 5,252.98 kB
+✓ built in 558ms

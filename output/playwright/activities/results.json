@@ -1,0 +1,282 @@
+{
+  "browser": "159.0.8154.113",
+  "viewport": {
+    "width": 375,
+    "height": 812
+  },
+  "transport": "file:",
+  "offline": true,
+  "buildSha256": "460726e38824035f88d742e5c7c51090b8bf35e21466bd6381d2f3ccd13ca70a",
+  "startedFrom": "Individual local save fixtures; generated solution prefixes for campaign checks",
+  "suites": [
+    "social",
+    "adBoundary",
+    "adRollback",
+    "replay",
+    "rewards",
+    "calendar"
+  ],
+  "checks": [
+    {
+      "name": "One missed day restored; no early tube award",
+      "observed": {
+        "lastCheck": "2026-12-23",
+        "days": 6
+      }
+    },
+    {
+      "name": "Three wins, chest and exactly one magnetic ball; skip suppressed",
+      "observed": true
+    },
+    {
+      "name": "dayRank with 49 bots, own row and alternating tabs",
+      "observed": {
+        "remaining": "23:03:49"
+      }
+    },
+    {
+      "name": "weekRank with 49 bots, own row and alternating tabs",
+      "observed": {
+        "remaining": "95:03:48"
+      }
+    },
+    {
+      "name": "Boutique tube",
+      "observed": {
+        "count": 16,
+        "id": "TUBE_15",
+        "spent": 0
+      }
+    },
+    {
+      "name": "Boutique ball",
+      "observed": {
+        "count": 20,
+        "id": "BALL_13",
+        "spent": 600
+      }
+    },
+    {
+      "name": "Boutique theme",
+      "observed": {
+        "count": 37,
+        "id": "THEME_2",
+        "spent": 0
+      }
+    },
+    {
+      "name": "Boutique effect",
+      "observed": {
+        "count": 3,
+        "id": "EFFECT_candle",
+        "spent": 0
+      }
+    },
+    {
+      "name": "Four equipped skins persisted through offline reload",
+      "observed": {
+        "tube": "TUBE_15",
+        "ball": "BALL_13",
+        "theme": "THEME_2",
+        "effect": "EFFECT_candle"
+      }
+    },
+    {
+      "name": "One free spin plus three rewarded spins, daily cap after reopen",
+      "observed": {
+        "weights": [
+          23,
+          8,
+          1,
+          17.5,
+          15,
+          17.5,
+          9,
+          9
+        ],
+        "rewards": [
+          "30 coins",
+          "Tube ×1",
+          "Undo ×2",
+          "30 coins"
+        ]
+      }
+    },
+    {
+      "name": "Calendar previous month, rewarded replay on first day",
+      "observed": {
+        "day": "2026-11-01",
+        "level": 18
+      }
+    },
+    {
+      "name": "New game from home shows an interstitial after five wins",
+      "observed": true
+    },
+    {
+      "name": "Next after level 1",
+      "observed": {
+        "interstitial": false,
+        "bannerAfterNext": true,
+        "priorAd": "none"
+      }
+    },
+    {
+      "name": "Next after level 2",
+      "observed": {
+        "interstitial": false,
+        "bannerAfterNext": true,
+        "priorAd": "none"
+      }
+    },
+    {
+      "name": "Next after level 3",
+      "observed": {
+        "interstitial": false,
+        "bannerAfterNext": true,
+        "priorAd": "none"
+      }
+    },
+    {
+      "name": "Next after level 4",
+      "observed": {
+        "interstitial": false,
+        "bannerAfterNext": true,
+        "priorAd": "none"
+      }
+    },
+    {
+      "name": "Next after level 5",
+      "observed": {
+        "interstitial": false,
+        "bannerAfterNext": true,
+        "priorAd": "none"
+      }
+    },
+    {
+      "name": "Next after level 6",
+      "observed": {
+        "interstitial": true,
+        "bannerAfterNext": true,
+        "priorAd": "none"
+      }
+    },
+    {
+      "name": "Next after level 7",
+      "observed": {
+        "interstitial": false,
+        "bannerAfterNext": true,
+        "priorAd": "level 6 receipt"
+      }
+    },
+    {
+      "name": "Next after level 8",
+      "observed": {
+        "interstitial": true,
+        "bannerAfterNext": true,
+        "priorAd": "fixture 61s ago"
+      }
+    },
+    {
+      "name": "Level 6 tube reward blocked Next interstitial",
+      "observed": {
+        "receiptAgeFixtureSeconds": 30
+      }
+    },
+    {
+      "name": "Rewarded add fail",
+      "observed": {
+        "elapsedMs": 885,
+        "grants": 0,
+        "rewardCooldown": false
+      }
+    },
+    {
+      "name": "Rewarded add cancel",
+      "observed": {
+        "elapsedMs": 1384,
+        "grants": 0,
+        "rewardCooldown": false
+      }
+    },
+    {
+      "name": "Rewarded add timeout",
+      "observed": {
+        "elapsedMs": 8657,
+        "grants": 0,
+        "rewardCooldown": false
+      }
+    },
+    {
+      "name": "Rewarded add manual",
+      "observed": {
+        "elapsedMs": 1155,
+        "grants": 0,
+        "rewardCooldown": false
+      }
+    },
+    {
+      "name": "Rewarded add ok",
+      "observed": {
+        "elapsedMs": 2119,
+        "grants": 1,
+        "rewardCooldown": true
+      }
+    },
+    {
+      "name": "Replay removed temporary tube and respected reward cooldown",
+      "observed": true
+    },
+    {
+      "name": "Replay over four steps warns, cancel retains state, confirm resets streak and shows interstitial",
+      "observed": true
+    },
+    {
+      "name": "Immediate second replay suppressed",
+      "observed": true
+    },
+    {
+      "name": "At four steps replay keeps streak; ad removal suppresses banner and interstitial",
+      "observed": true
+    },
+    {
+      "name": "Mock ad removal persists across offline reload and hides the banner",
+      "observed": true
+    },
+    {
+      "name": "Voluntary undo remains available after ad removal",
+      "observed": {
+        "uses": 5,
+        "steps": 1
+      }
+    },
+    {
+      "name": "Voluntary shuffle after depletion creates one reversible shuffle",
+      "observed": true
+    },
+    {
+      "name": "Skip advances campaign without issuing win or coins",
+      "observed": true
+    },
+    {
+      "name": "Four-level chest doubled once, offline reload preserved receipt",
+      "observed": {
+        "original": 110,
+        "doubled": 220
+      }
+    },
+    {
+      "name": "Calendar seventh crown, seven-day chest, both ladder scores survive offline reload exactly once",
+      "observed": {
+        "day": "2026-11-07",
+        "gems": 1,
+        "tubes": 2,
+        "weeklyWins": 1,
+        "dailyPoints": 5
+      }
+    }
+  ],
+  "issues": [],
+  "failures": [],
+  "ok": true
+}

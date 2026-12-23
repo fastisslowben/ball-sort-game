@@ -1,0 +1,66 @@
+
+> lunar-marblery@1.0.0 activities
+> tsx tests/activities.ts
+
+Running social
+One missed day restored; no early tube award { lastCheck: '2026-12-23', days: 6 }
+Three wins, chest and exactly one magnetic ball; skip suppressed true
+dayRank with 49 bots, own row and alternating tabs { remaining: '23:03:49' }
+weekRank with 49 bots, own row and alternating tabs { remaining: '95:03:48' }
+Boutique tube { count: 16, id: 'TUBE_15', spent: 0 }
+Boutique ball { count: 20, id: 'BALL_13', spent: 600 }
+Boutique theme { count: 37, id: 'THEME_2', spent: 0 }
+Boutique effect { count: 3, id: 'EFFECT_candle', spent: 0 }
+Four equipped skins persisted through offline reload {
+  tube: 'TUBE_15',
+  ball: 'BALL_13',
+  theme: 'THEME_2',
+  effect: 'EFFECT_candle'
+}
+One free spin plus three rewarded spins, daily cap after reopen {
+  weights: [
+    23,    8, 1, 17.5,
+    15, 17.5, 9,    9
+  ],
+  rewards: [ '30 coins', 'Tube ×1', 'Undo ×2', '30 coins' ]
+}
+Calendar previous month, rewarded replay on first day { day: '2026-11-01', level: 18 }
+Running adBoundary
+New game from home shows an interstitial after five wins true
+Next after level 1 { interstitial: false, bannerAfterNext: true, priorAd: 'none' }
+Next after level 2 { interstitial: false, bannerAfterNext: true, priorAd: 'none' }
+Next after level 3 { interstitial: false, bannerAfterNext: true, priorAd: 'none' }
+Next after level 4 { interstitial: false, bannerAfterNext: true, priorAd: 'none' }
+Next after level 5 { interstitial: false, bannerAfterNext: true, priorAd: 'none' }
+Next after level 6 { interstitial: true, bannerAfterNext: true, priorAd: 'none' }
+Next after level 7 {
+  interstitial: false,
+  bannerAfterNext: true,
+  priorAd: 'level 6 receipt'
+}
+Next after level 8 {
+  interstitial: true,
+  bannerAfterNext: true,
+  priorAd: 'fixture 61s ago'
+}
+Level 6 tube reward blocked Next interstitial { receiptAgeFixtureSeconds: 30 }
+Running adRollback
+Rewarded add fail { elapsedMs: 885, grants: 0, rewardCooldown: false }
+Rewarded add cancel { elapsedMs: 1384, grants: 0, rewardCooldown: false }
+Rewarded add timeout { elapsedMs: 8657, grants: 0, rewardCooldown: false }
+Rewarded add manual { elapsedMs: 1155, grants: 0, rewardCooldown: false }
+Rewarded add ok { elapsedMs: 2119, grants: 1, rewardCooldown: true }
+Replay removed temporary tube and respected reward cooldown true
+Running replay
+Replay over four steps warns, cancel retains state, confirm resets streak and shows interstitial true
+Immediate second replay suppressed true
+At four steps replay keeps streak; ad removal suppresses banner and interstitial true
+Running rewards
+Mock ad removal persists across offline reload and hides the banner true
+Voluntary undo remains available after ad removal { uses: 5, steps: 1 }
+Voluntary shuffle after depletion creates one reversible shuffle true
+Skip advances campaign without issuing win or coins true
+Four-level chest doubled once, offline reload preserved receipt { original: 110, doubled: 220 }
+Running calendar
+Calendar seventh crown, seven-day chest, both ladder scores survive offline reload exactly once { day: '2026-11-07', gems: 1, tubes: 2, weeklyWins: 1, dailyPoints: 5 }
+output/playwright/activities/results.json PASS 36 checks []
