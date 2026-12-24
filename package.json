@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --port 4173 --strictPort",
+    "preview": "vite preview --port 4391 --strictPort",
     "test": "vitest run",
     "assets:art": "python3 tools/process_art.py",
     "assets:audio": "node tools/gen_audio.mjs",

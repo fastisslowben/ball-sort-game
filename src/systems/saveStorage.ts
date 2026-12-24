@@ -31,7 +31,7 @@ export const DEFAULT_SETTINGS: Settings = {
   music: true,
   vibration: true,
   colorblind: false,
-  autoImport: true,
+  autoImport: false,
   slowMode: false,
 };
 

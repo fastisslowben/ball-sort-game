@@ -89,7 +89,8 @@ def tubes():
     for name in ['tube_crystal', 'tube_frosted', 'tube_flask', 'tube_pillar']:
         a = np.array(raw(name).convert('RGB')).astype(float)
         lum = a.max(axis=2)
-        alpha = np.clip((lum - 18) / 200, 0, 1) ** 0.9
+        # keep rims / highlight streaks, drop the milky interior so balls stay saturated
+        alpha = np.clip((lum - 45) / 170, 0, 1) ** 1.6
         rgb = np.clip(a / np.maximum(alpha[..., None], 1e-3), 0, 255)
         rgb = rgb * 0.35 + 255 * 0.65  # keep a faint tint, mostly white light
         out = np.dstack([rgb, alpha * 255]).astype(np.uint8)
