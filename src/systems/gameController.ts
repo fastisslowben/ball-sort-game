@@ -315,6 +315,7 @@ export class GameController {
     if (this.selected < 0) {
       if (this.state.canSelectSource(i)) {
         this.select(i);
+        if (this.noMove.stage === 'tip' && this.validTargets(i).length === 0) this.ineffective();
         if (this.opts.autoImport) {
           const tg = this.validTargets(i);
           if (tg.length === 1) this.commitMove(i, tg[0]);

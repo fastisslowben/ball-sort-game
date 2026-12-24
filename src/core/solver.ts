@@ -4,10 +4,15 @@ import { BoardState, type MoveOptions } from './boardState';
 import { SOLVER_BUDGET } from './constants';
 import type { Move, RecordStep, ScoredMove, SolveResult } from './types';
 
+/**
+ * ScoreMove (dev spec §3.1). Tier 1 ("直接集满整管") = the move seals the target as a full
+ * monochrome tube. This reading is the one that reproduces every value of the §3.1 truth
+ * sample (e.g. T0 → T2 onto [3,1] must score 52, not 152) — see SPEC_NOTES.md.
+ */
 export function scoreMove(state: BoardState, from: number, to: number, moveCount: number): number {
   const toCount = state.getCount(to);
   if (toCount >= 1 && state.getTopColor(to) === state.getTopColor(from)) {
-    const base = toCount + moveCount >= state.getCapacity(to) ? 150 : 50;
+    const base = toCount + moveCount >= state.getCapacity(to) && isMonochrome(state, to) ? 150 : 50;
     return base + moveCount;
   }
   if (state.isEmpty(to)) {
@@ -17,6 +22,12 @@ export function scoreMove(state: BoardState, from: number, to: number, moveCount
     return 5 + moveCount;
   }
   return moveCount;
+}
+
+function isMonochrome(state: BoardState, i: number): boolean {
+  const b = state.tubes[i].balls;
+  for (let k = 1; k < b.length; k++) if (b[k].color !== b[0].color) return false;
+  return true;
 }
 
 /** per capacity class keep only the lowest-index importable empty tube */
