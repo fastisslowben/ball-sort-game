@@ -250,6 +250,7 @@ export class GameController {
     });
     void cols;
     this.sched.at(now + TIMING.spawnMax, () => (this.spawnActive = false), 'spawn');
+    this.sched.at(now + TIMING.spawnMax + 40, () => this.afterSettle()); // a board can start dead-locked
   }
 
   /** first touch skips the remaining spawn tail (impatient players never wait) */

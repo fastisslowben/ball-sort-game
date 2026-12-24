@@ -613,3 +613,13 @@ export function qaWin(app: App): void {
     stepFn();
   }
 }
+
+// ------------------------------------------------------------------ rating prompt
+export function rateModal(app: App): Promise<void> {
+  return new Promise((resolve) => {
+    const stars = h('div', { style: 'text-align:center;font-size:34px;letter-spacing:4px;color:#ffe27a;cursor:pointer' }, '★★★★★');
+    const ok = btn3d('green', ['RATE 5 STARS'], () => { app.toast('Thank you!'); m.close(); }, '', { 'data-qa': 'rate-ok' });
+    const later = h('button', { class: 'link-btn', onclick: () => m.close() }, 'Maybe later');
+    const m = openModal(app, 'Enjoying Color Ball Sort?', [h('div', { style: 'text-align:center' }, 'A quick rating helps a lot.'), stars], { actions: [ok, later], qa: 'rate', onClose: resolve });
+  });
+}

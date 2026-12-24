@@ -74,7 +74,11 @@ export function ensureDaily(save: SaveDataV3, now: number): DailyLeaderboardStat
   const dk = dateKey(now);
   if (!save.dlb || save.dlb.dateKey !== dk) {
     const prevTier = save.dlb?.tierIndex ?? 0;
-    save.dlb = createDailyBoard(prevTier, dk, now);
+    // bots have been playing since local midnight; the player is active from now on
+    const midnight = new Date(now);
+    midnight.setHours(0, 0, 0, 0);
+    save.dlb = createDailyBoard(prevTier, dk, midnight.getTime());
+    save.dlb.lastPlayerActiveTs = now;
   }
   simulateDaily(save.dlb, now);
   return save.dlb;

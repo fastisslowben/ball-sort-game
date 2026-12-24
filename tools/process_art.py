@@ -146,8 +146,8 @@ def keyed():
             img = fit_square(img, size)
         img.save(os.path.join(OUT, name + '.png'), optimize=True)
     for name in ['deco_vine', 'deco_curtain']:
-        img = key_green(raw(name))
-        fit_box(img, 256, 968).save(os.path.join(OUT, name + '.png'), optimize=True)
+        img = key_green(raw(name))  # trimmed to content, then stretched to the tube texture box
+        img.resize((256, 968), Image.LANCZOS).save(os.path.join(OUT, name + '.png'), optimize=True)
     logo = key_green(raw('logo'))
     s = 900 / logo.width
     logo.resize((900, round(logo.height * s)), Image.LANCZOS).save(os.path.join(OUT, 'logo.png'), optimize=True)

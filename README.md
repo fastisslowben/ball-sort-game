@@ -31,3 +31,53 @@
 1. **100% 原创美术与音频**：所有背景主题图、玻璃试管、12 色高光球体、特殊障碍覆盖层、3D 按钮与 UI 图标必须使用 **内置生图工具或 `tuzi` 生图接口** 原创生成（可结合 Canvas 精修）；所有音效、5 阶夸奖语音与舒缓钢琴 BGM 必须采用 Web Audio 合成、CC0 或原创 TTS 生成。
 2. **零外部依赖与零侵权**：严禁引用任何第三方商业包体素材、直链或标识信息；应用须支持 `npm install && npm run build` 本地一键构建并完全离线可玩。
 3. **统一验收标准**：所有分支须完整通过 [ball_sort_dev_spec.md](./ball_sort_dev_spec.md) 第 6 节定义的 **10 项共用验收门禁**（含 `360×640`、`375×812`、`1024×768` 三视口布局验证与核心求解器/冷却/存档迁移单元测试绿灯）。
+
+---
+
+## 4. `feat/claude-dev` 实现说明（Claude 分支）
+
+### 4.1 本地试玩 / 构建 / 测试
+
+```bash
+npm install            # 仅开发依赖：typescript / vite / vitest / playwright
+npm run build          # tsc --noEmit 严格类型检查 + vite 生产构建 → dist/
+npm run preview        # 本地静态预览 http://127.0.0.1:4391/
+# 或直接双击 dist/index.html（file:// 下同样可离线游玩：IIFE 脚本 + 相对路径资源，音频自动降级为 HTMLAudio）
+npm test               # vitest 单元测试
+npm run qa:viewports   # Playwright 三视口验收（需先 npm run build），输出 qa/report.json 与 qa/screens/
+npm run dev            # 开发热更新
+```
+
+- **QA 调试抽屉**：首页左下角 `QA` 按钮（跳关 / 强制任意变体 / 极值棋盘 / 广告模拟正常·中途关闭·失败·超时 / 去广告开关 / 时间穿越 +30min·+1天·+1周 / 冷却实时读数 / 五轨时序日志 / 帧耗）。
+- **体验入口 Mode Lab**：首页卡片，一键体验 6/8 球加高、问号、幕布、冰封、藤蔓、限出、磁铁、幸运饼干、液态水球、15 管峰值与 14×8 极值盘面。
+- 控制台调试句柄：`window.__cbs`（`qaState()` 返回布局/重叠/时序/对象池等实测数据）。
+
+### 4.2 工程结构（与开发规格 §1.2 一一对应）
+
+```text
+src/core/          types · constants(全部规格常量单一真值) · boardState · solver · shuffleRules · levelGenerator · rng
+src/core/postProcessors/   question · curtain · frozen · vine · limitOut · magnet · cookie（统一 IGamePostProcessor）
+src/systems/       gameController · layoutEngine · noMoveSystem · difficultyAssist · behavioralFeedback · progressionSystem
+                   leaderboardSystem · monetizationSystem · audioSystem · hapticSystem · saveStorage · clock
+src/renderer/      boardRenderer(Canvas 2D, 双层玻璃管) · motion(缓动/分段运动学) · particles(对象池) · assets
+src/ui/            app(首页/局内/HUD/输入状态机/广告与结算流) · modals(全部弹窗 + QA 抽屉) · dom · styles.css
+public/assets/     img/(50 张原创美术) · audio/(14 SFX + 5 语音 + 1 BGM)
+tools/             art_specs.txt(生图提示词) · process_art.py(美术后处理) · gen_audio.mjs(音频合成) · qa_viewports.mjs
+tests/             9 个 vitest 套件
+```
+
+### 4.3 原创资产生产链路（零第三方素材、零外链）
+
+| 资产 | 生产方式 |
+| :--- | :--- |
+| 6 张主题背景 / 4 套玻璃管 / 球体明暗底图 / 问号·冰封×2·磁铁·饼干覆盖层 / 木塞·蜡烛·藤蔓·幕布·宝箱·皇冠 / 14 个 UI 图标 / 标题字标 | 本机内置生图工具（grok `image_gen`）按 `tools/art_specs.txt` 全新生成 → `tools/process_art.py` 抠绿、亮度转 Alpha、9-Slice 规格化 |
+| 12(+1) 色球体图集 | 以生成的瓷球明暗图为光照底，按开发规格 §2.1 HEX 真值（中心/左上高光/下缘反光）逐色烘焙 128×128 |
+| 14 条 SFX | `tools/gen_audio.mjs` 纯算法合成（模态玻璃/钟声分音 + 滤波噪声） |
+| 140 s 舒缓钢琴循环 BGM | 程序化作曲 + 加性钢琴模型 + Schroeder 混响，尾音回卷实现无缝循环 |
+| 5 阶夸奖语音 | 本机 TTS（macOS `say`）生成并经 ffmpeg 修剪/响度归一 |
+
+字体：规格指定的 Nunito / Libre Franklin / Satisfy 未打包任何字体文件（避免外部资源），按 CSS 字体栈优先使用本机已安装版本，否则回退系统圆润无衬线体。
+
+### 4.4 规格解读与裁决记录
+
+详见 [SPEC_NOTES.md](./SPEC_NOTES.md)（ScoreMove 第 1 梯队判定、抬球高度与双行净空、变体穿插节律、37 套主题与 6 套底图映射等）。

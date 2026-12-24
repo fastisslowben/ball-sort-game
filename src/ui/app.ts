@@ -1,6 +1,6 @@
 // App shell: boot / asset loading, Home + Game screens, HUD, pointer state machine
 // (First-Pointer-Wins + 24 px drag cancel), items, ads/reward flows, win flow.
-import { GEOMETRY, PRAISE_COLORS, SKIP_CFG, STREAK7, THEME_RECIPES, TIMING, WHEEL, WIN_STREAK, ITEMS_CONFIG } from '../core/constants';
+import { GEOMETRY, PRAISE_COLORS, RATE_CFG, SKIP_CFG, STREAK7, THEME_RECIPES, TIMING, WHEEL, WIN_STREAK, ITEMS_CONFIG } from '../core/constants';
 import { AdditionalModeFlags, FullTubeEffectId, GameMode, type LevelData, type SettingKey } from '../core/types';
 import { dateKey, weekKey } from '../core/rng';
 import { customLevel, dailyLevel, mainLevel, replacementLevel, specifiedLevel } from '../core/levelGenerator';
@@ -19,6 +19,8 @@ import type { PraiseEvent } from '../systems/behavioralFeedback';
 import type { RecommendedItem } from '../systems/noMoveSystem';
 import { btn3d, h, icon, setBadge } from './dom';
 import * as M from './modals';
+
+const RATE_AND_AWAKE = { awakeMs: 600_000 };
 
 export type PlayMode = { kind: 'main' } | { kind: 'daily'; dk: string } | { kind: 'lab'; label: string; make: () => LevelData };
 
@@ -139,10 +141,13 @@ export class App {
     (this as unknown as { _bottoms: number[] })._bottoms = [normalBottom, compactBottom];
   }
 
+  /** compact fallback: top bar whitespace −12 px and bottom reserve → banner + 8 px */
   private applyItemBottom(): void {
     const b = (this as unknown as { _bottoms?: number[] })._bottoms;
     if (!b) return;
-    this.root.style.setProperty('--item-bottom', `${this.game.layout?.compact ? b[1] : b[0]}px`);
+    const compact = this.screen === 'game' && !!this.game.layout?.compact;
+    this.root.style.setProperty('--item-bottom', `${compact ? b[1] : b[0]}px`);
+    this.root.classList.toggle('compact', compact);
   }
 
   // ------------------------------------------------------------------ skins / settings
@@ -365,7 +370,19 @@ export class App {
     this.beginLevel(make(), false);
   }
 
+  private wakeLock: { release(): Promise<void> } | null = null;
+  private wakeTimer = 0;
+  /** keep the screen awake during play (600 s window); silent no-op where unsupported */
+  private keepAwake(): void {
+    const nav = navigator as unknown as { wakeLock?: { request(t: 'screen'): Promise<{ release(): Promise<void> }> } };
+    clearTimeout(this.wakeTimer);
+    this.wakeTimer = window.setTimeout(() => { void this.wakeLock?.release().catch(() => undefined); this.wakeLock = null; }, RATE_AND_AWAKE.awakeMs);
+    if (this.wakeLock || !nav.wakeLock) return;
+    nav.wakeLock.request('screen').then((l) => (this.wakeLock = l)).catch(() => undefined);
+  }
+
   beginLevel(level: LevelData, magnet: boolean, keepAdded = 0): void {
+    this.keepAwake();
     if (this.mode.kind !== 'lab') this.water = false;
     this.screen = 'game';
     this.clearUi();
@@ -785,10 +802,27 @@ export class App {
       info.coins = 0;
     }
     M.resultModal(this, info);
+    this.maybeRate();
   }
+
+  /** rating prompt: after finish_games wins, at most once per last_pop_gap_days */
+  private maybeRate(): void {
+    const s = this.save as typeof this.save & { ratePromptTs?: number };
+    if (this.mode.kind !== 'main' || s.mainWins < RATE_CFG.finish_games) return;
+    if (s.ratePromptTs && this.now() - s.ratePromptTs < RATE_CFG.last_pop_gap_days * 86400000) return;
+    s.ratePromptTs = this.now();
+    this.store.save();
+    this.pendingRate = true;
+  }
+
+  pendingRate = false;
 
   async nextAfterWin(): Promise<void> {
     this.banner.endResultFlowBannerSuppression();
+    if (this.pendingRate) {
+      this.pendingRate = false;
+      await M.rateModal(this);
+    }
     if (this.mode.kind === 'main') {
       await this.maybeInterstitial('show_beforenext');
       this.startMain();
@@ -811,6 +845,7 @@ export class App {
       case 'max14x8': return L('14 × 8', () => customLevel(12, 2, 8));
       case 'dense14': return L('14 TUBES', () => customLevel(12, 2, 4));
       case 'five': return L('5 TUBES', () => customLevel(3, 2, 4));
+      case 'deadlock': return L('NO MOVES', () => ({ ...customLevel(3, 2, 4, 0, 'dl'), tubes: [[1, 2, 1, 2], [2, 1, 2, 1], [3, 3, 3]].map((c, i) => ({ id: i, capacity: 4, balls: c.map((color, k) => ({ id: `dl${i}_${k}`, color })) })) }));
       case 'water': return L('LIQUID', () => ({ ...customLevel(5, 2, 4, 0, 'water'), mode: GameMode.SpecialWater }), true);
       default: {
         const flag = Number(kind);
@@ -869,6 +904,11 @@ export class App {
       ads: this.ads.log,
       catalog: SHOP_CATALOG.length,
     };
+  }
+
+  /** QA: solver-driven taps until the board is won */
+  qaWinNow(): void {
+    M.qaWin(this);
   }
 
   selectEffect(effect: FullTubeEffectId): void {

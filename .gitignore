@@ -1,6 +1,6 @@
-node_modules/
-dist/
-tools/art_raw/
-qa/tmp/
 *.log
 .DS_Store
+dist/
+node_modules/
+qa/tmp/
+tools/art_raw/

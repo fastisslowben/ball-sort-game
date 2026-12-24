@@ -1,0 +1,2245 @@
+{
+  "generatedAt": "2026-12-24T00:46:23.007Z",
+  "viewports": [
+    {
+      "viewport": "360x640",
+      "boards": [
+        {
+          "board": "deadlock",
+          "level": {
+            "key": "Q:3:2:4:0:dl",
+            "tubes": 3,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 50.400000000000006,
+            "tubeW": 62.49600000000001,
+            "tubeH": 227.304,
+            "gap": 35.92799999999999,
+            "pitch": 98.424,
+            "compact": false,
+            "minHit": 98.424,
+            "rows": [
+              3
+            ],
+            "envelope": {
+              "x": 50.328,
+              "y": 134.51466666666664,
+              "w": 259.34400000000005,
+              "h": 290.30400000000003
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "five",
+          "level": {
+            "key": "Q:3:2:4:0:qa",
+            "tubes": 5,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 46.77966101694915,
+            "tubeW": 58.00677966101694,
+            "tubeH": 210.97627118644064,
+            "gap": 10.291525423728812,
+            "pitch": 68.29830508474575,
+            "compact": false,
+            "minHit": 68.29830508474572,
+            "rows": [
+              5
+            ],
+            "envelope": {
+              "x": 14.400000000000006,
+              "y": 144.94124293785313,
+              "w": 331.19999999999993,
+              "h": 269.45084745762705
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "dense14",
+          "level": {
+            "key": "Q:12:2:4:0:qa",
+            "tubes": 14,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 33.12,
+            "tubeW": 41.068799999999996,
+            "tubeH": 149.3712,
+            "gap": 7.2863999999999995,
+            "pitch": 48.355199999999996,
+            "compact": false,
+            "minHit": 48.35519999999997,
+            "rows": [
+              7,
+              7
+            ],
+            "envelope": {
+              "x": 14.400000000000034,
+              "y": 88.06746666666669,
+              "w": 331.2,
+              "h": 383.1984
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "max15",
+          "level": {
+            "key": "Q:12:3:4:0:qa",
+            "tubes": 15,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 28.90052356020942,
+            "tubeW": 35.83664921465968,
+            "tubeH": 130.34136125654447,
+            "gap": 6.358115183246073,
+            "pitch": 42.19476439790575,
+            "compact": false,
+            "minHit": 42.194764397905715,
+            "rows": [
+              8,
+              7
+            ],
+            "envelope": {
+              "x": 14.400000000000034,
+              "y": 112.47713787085519,
+              "w": 331.19999999999993,
+              "h": 334.37905759162294
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "max14x8",
+          "level": {
+            "key": "Q:12:2:8:0:qa",
+            "tubes": 14,
+            "capacity": 8,
+            "flags": 0
+          },
+          "layout": {
+            "D": 23.462376403552874,
+            "tubeW": 29.093346740405565,
+            "tubeH": 203.4188034188034,
+            "gap": 15.94332160214513,
+            "pitch": 45.0366683425507,
+            "compact": true,
+            "minHit": 45.03666834255068,
+            "rows": [
+              7,
+              7
+            ],
+            "envelope": {
+              "x": 30.343321602145124,
+              "y": 51.333333333333336,
+              "w": 299.31335679570975,
+              "h": 466.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "tall6",
+          "level": {
+            "key": "S:6:3",
+            "tubes": 10,
+            "capacity": 6,
+            "flags": 0
+          },
+          "layout": {
+            "D": 27.505827505827508,
+            "tubeW": 34.10722610722611,
+            "tubeH": 181.26340326340326,
+            "gap": 26.777311577311576,
+            "pitch": 60.88453768453769,
+            "compact": false,
+            "minHit": 60.88453768453768,
+            "rows": [
+              5,
+              5
+            ],
+            "envelope": {
+              "x": 41.17731157731157,
+              "y": 63.33333333333336,
+              "w": 277.64537684537686,
+              "h": 432.66666666666663
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "tall8",
+          "level": {
+            "key": "S:8:5",
+            "tubes": 11,
+            "capacity": 8,
+            "flags": 0
+          },
+          "layout": {
+            "D": 23.462376403552874,
+            "tubeW": 29.093346740405565,
+            "tubeH": 203.4188034188034,
+            "gap": 22.377131365366658,
+            "pitch": 51.47047810577222,
+            "compact": true,
+            "minHit": 51.4704781057722,
+            "rows": [
+              6,
+              5
+            ],
+            "envelope": {
+              "x": 36.77713136536664,
+              "y": 51.333333333333336,
+              "w": 286.44573726926666,
+              "h": 466.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "water",
+          "level": {
+            "key": "Q:5:2:4:0:water",
+            "tubes": 7,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 29.14360126764621,
+            "pitch": 75.51409968308845,
+            "compact": false,
+            "minHit": 75.51409968308843,
+            "rows": [
+              4,
+              3
+            ],
+            "envelope": {
+              "x": 43.54360126764621,
+              "y": 63.33333333333333,
+              "w": 272.9127974647075,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "1",
+          "level": {
+            "key": "Q:7:2:4:1:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 1
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 16.55791798713147,
+            "pitch": 62.9284164025737,
+            "compact": false,
+            "minHit": 62.9284164025737,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 30.95791798713148,
+              "y": 63.33333333333333,
+              "w": 298.0841640257371,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "2",
+          "level": {
+            "key": "Q:7:2:4:2:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 2
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 16.55791798713147,
+            "pitch": 62.9284164025737,
+            "compact": false,
+            "minHit": 62.9284164025737,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 30.95791798713148,
+              "y": 63.33333333333333,
+              "w": 298.0841640257371,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "4",
+          "level": {
+            "key": "Q:7:2:4:4:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 4
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 16.55791798713147,
+            "pitch": 62.9284164025737,
+            "compact": false,
+            "minHit": 62.9284164025737,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 30.95791798713148,
+              "y": 63.33333333333333,
+              "w": 298.0841640257371,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "8",
+          "level": {
+            "key": "Q:7:2:4:8:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 8
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 16.55791798713147,
+            "pitch": 62.9284164025737,
+            "compact": false,
+            "minHit": 62.9284164025737,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 30.95791798713148,
+              "y": 63.33333333333333,
+              "w": 298.0841640257371,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "16",
+          "level": {
+            "key": "Q:7:2:4:16:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 16
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 16.55791798713147,
+            "pitch": 62.9284164025737,
+            "compact": false,
+            "minHit": 62.9284164025737,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 30.95791798713148,
+              "y": 63.33333333333333,
+              "w": 298.0841640257371,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "32",
+          "level": {
+            "key": "Q:7:2:4:32:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 32
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 16.55791798713147,
+            "pitch": 62.9284164025737,
+            "compact": false,
+            "minHit": 62.9284164025737,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 30.95791798713148,
+              "y": 63.33333333333333,
+              "w": 298.0841640257371,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "64",
+          "level": {
+            "key": "Q:7:2:4:64:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 64
+          },
+          "layout": {
+            "D": 37.39556323825987,
+            "tubeW": 46.370498415442235,
+            "tubeH": 168.653990204552,
+            "gap": 16.55791798713147,
+            "pitch": 62.9284164025737,
+            "compact": false,
+            "minHit": 62.9284164025737,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 30.95791798713148,
+              "y": 63.33333333333333,
+              "w": 298.0841640257371,
+              "h": 432.6666666666667
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        }
+      ],
+      "modals": [
+        {
+          "name": "settings",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 57.59375,
+            "right": 329.9375,
+            "bottom": 582.390625
+          }
+        },
+        {
+          "name": "shop",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 57.59375,
+            "right": 329.9375,
+            "bottom": 582.390625
+          }
+        },
+        {
+          "name": "lab",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 152.5625,
+            "right": 329.9375,
+            "bottom": 487.4375
+          }
+        },
+        {
+          "name": "qa",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 57.59375,
+            "right": 329.9375,
+            "bottom": 582.390625
+          }
+        },
+        {
+          "name": "calendar",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 100.46875,
+            "right": 329.9375,
+            "bottom": 539.515625
+          }
+        },
+        {
+          "name": "dlb",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 57.59375,
+            "right": 329.9375,
+            "bottom": 582.390625
+          }
+        },
+        {
+          "name": "wlb",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 57.59375,
+            "right": 329.9375,
+            "bottom": 582.390625
+          }
+        },
+        {
+          "name": "streak7",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 236.125,
+            "right": 329.9375,
+            "bottom": 403.875
+          }
+        },
+        {
+          "name": "wheel",
+          "ok": true,
+          "rect": {
+            "left": 30.0625,
+            "top": 127.875,
+            "right": 329.9375,
+            "bottom": 512.125
+          }
+        }
+      ],
+      "checks": {
+        "lv1Timeline": [
+          {
+            "t": 0,
+            "ev": "commit"
+          },
+          {
+            "t": 0,
+            "ev": "pipe_clk"
+          },
+          {
+            "t": 221,
+            "ev": "land:0"
+          },
+          {
+            "t": 272,
+            "ev": "land:1"
+          },
+          {
+            "t": 313,
+            "ev": "land:2"
+          },
+          {
+            "t": 313,
+            "ev": "release"
+          },
+          {
+            "t": 313,
+            "ev": "pipe_success"
+          },
+          {
+            "t": 672,
+            "ev": "contact:EFFECT_stopper"
+          },
+          {
+            "t": 672,
+            "ev": "praise:Good!"
+          },
+          {
+            "t": 713,
+            "ev": "voice:01_good"
+          },
+          {
+            "t": 1713,
+            "ev": "win"
+          }
+        ],
+        "afterLv1": {
+          "level": 2,
+          "mainWins": 1,
+          "banner": true
+        },
+        "undo": {
+          "ok": true,
+          "before": 1,
+          "after": 0,
+          "undoLeft": 4
+        },
+        "addTube": {
+          "tubes": 4,
+          "added": 1
+        },
+        "autoWin": {
+          "timeline": [
+            {
+              "t": 318,
+              "ev": "land:2"
+            },
+            {
+              "t": 318,
+              "ev": "release"
+            },
+            {
+              "t": 318,
+              "ev": "pipe_success"
+            },
+            {
+              "t": 351,
+              "ev": "voice:06_perfect"
+            },
+            {
+              "t": 676,
+              "ev": "contact:EFFECT_stopper"
+            },
+            {
+              "t": 676,
+              "ev": "praise:Perfect!"
+            },
+            {
+              "t": 718,
+              "ev": "voice:06_perfect"
+            },
+            {
+              "t": 1718,
+              "ev": "win"
+            }
+          ],
+          "maxFrameMs": 1.9187805183272288,
+          "pools": {
+            "confetti": 120,
+            "sparkle": 0,
+            "flyStars": 0
+          },
+          "stars": 36
+        },
+        "homeOverlaps": {
+          "overlaps": [],
+          "offscreen": []
+        },
+        "lightTheme": {
+          "hud": "rgb(25, 30, 45)",
+          "light": true
+        },
+        "rewarded": {
+          "tubes": 6,
+          "rvTs": true,
+          "log": [
+            {
+              "kind": "rewarded",
+              "placement": "add_tube",
+              "outcome": "Granted",
+              "t": 1798073230190
+            }
+          ]
+        },
+        "rewardedFail": {
+          "tubes": 6,
+          "toast": "Ad not ready, please try again later"
+        },
+        "gestures": {
+          "multiTouchSelected": 0,
+          "expected": 0,
+          "dragCancelSelected": -1
+        },
+        "deadlock": {
+          "tip": true,
+          "fullscreen": true,
+          "afterAddTube": 4
+        },
+        "images": {
+          "failed": [],
+          "loaded": 50,
+          "broken": []
+        },
+        "audio": {
+          "loaded": 20,
+          "failed": []
+        }
+      },
+      "errors": [],
+      "notFound": [],
+      "external": []
+    },
+    {
+      "viewport": "375x812",
+      "boards": [
+        {
+          "board": "deadlock",
+          "level": {
+            "key": "Q:3:2:4:0:dl",
+            "tubes": 3,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 52.50000000000001,
+            "tubeW": 65.10000000000001,
+            "tubeH": 236.77500000000003,
+            "gap": 37.425,
+            "pitch": 102.525,
+            "compact": false,
+            "minHit": 102.525,
+            "rows": [
+              3
+            ],
+            "envelope": {
+              "x": 52.42500000000001,
+              "y": 212.82777777777778,
+              "w": 270.15000000000003,
+              "h": 302.4000000000001
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "five",
+          "level": {
+            "key": "Q:3:2:4:0:qa",
+            "tubes": 5,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 223.68879472693033,
+              "w": 345,
+              "h": 280.67796610169495
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "dense14",
+          "level": {
+            "key": "Q:12:2:4:0:qa",
+            "tubes": 14,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 34.5,
+            "tubeW": 42.78,
+            "tubeH": 155.595,
+            "gap": 7.59,
+            "pitch": 50.370000000000005,
+            "compact": false,
+            "minHit": 50.370000000000005,
+            "rows": [
+              7,
+              7
+            ],
+            "envelope": {
+              "x": 14.999999999999972,
+              "y": 164.44527777777776,
+              "w": 345,
+              "h": 399.1650000000001
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "max15",
+          "level": {
+            "key": "Q:12:3:4:0:qa",
+            "tubes": 15,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 30.104712041884813,
+            "tubeW": 37.329842931937165,
+            "tubeH": 135.7722513089005,
+            "gap": 6.623036649214659,
+            "pitch": 43.95287958115183,
+            "compact": false,
+            "minHit": 43.95287958115182,
+            "rows": [
+              8,
+              7
+            ],
+            "envelope": {
+              "x": 15.000000000000028,
+              "y": 189.87201861547413,
+              "w": 345,
+              "h": 348.31151832460733
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "max14x8",
+          "level": {
+            "key": "Q:12:2:8:0:qa",
+            "tubes": 14,
+            "capacity": 8,
+            "flags": 0
+          },
+          "layout": {
+            "D": 29.99553097592313,
+            "tubeW": 37.194458410144684,
+            "tubeH": 260.0612535612535,
+            "gap": 10.579848891123405,
+            "pitch": 47.77430730126809,
+            "compact": false,
+            "minHit": 47.77430730126804,
+            "rows": [
+              7,
+              7
+            ],
+            "envelope": {
+              "x": 25.57984889112339,
+              "y": 65.72222222222223,
+              "w": 323.8403022177532,
+              "h": 596.6111111111111
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "tall6",
+          "level": {
+            "key": "S:6:3",
+            "tubes": 10,
+            "capacity": 6,
+            "flags": 0
+          },
+          "layout": {
+            "D": 37.928233382778835,
+            "tubeW": 47.03100939464576,
+            "tubeH": 249.94705799251253,
+            "gap": 18.307492171128533,
+            "pitch": 65.3385015657743,
+            "compact": false,
+            "minHit": 65.33850156577427,
+            "rows": [
+              5,
+              5
+            ],
+            "envelope": {
+              "x": 33.30749217112853,
+              "y": 65.72222222222223,
+              "w": 308.3850156577429,
+              "h": 596.6111111111111
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "tall8",
+          "level": {
+            "key": "S:8:5",
+            "tubes": 11,
+            "capacity": 8,
+            "flags": 0
+          },
+          "layout": {
+            "D": 29.99553097592313,
+            "tubeW": 37.194458410144684,
+            "tubeH": 260.0612535612535,
+            "gap": 17.404749934161696,
+            "pitch": 54.599208344306376,
+            "compact": false,
+            "minHit": 54.59920834430636,
+            "rows": [
+              6,
+              5
+            ],
+            "envelope": {
+              "x": 32.404749934161714,
+              "y": 65.72222222222223,
+              "w": 310.1905001316766,
+              "h": 596.6111111111111
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "water",
+          "level": {
+            "key": "Q:5:2:4:0:water",
+            "tubes": 7,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 51.565351003553246,
+            "tubeW": 63.941035244406024,
+            "tubeH": 232.55973302602513,
+            "gap": 17.84717180447518,
+            "pitch": 81.7882070488812,
+            "compact": false,
+            "minHit": 81.78820704888119,
+            "rows": [
+              4,
+              3
+            ],
+            "envelope": {
+              "x": 32.84717180447518,
+              "y": 65.72222222222229,
+              "w": 309.30565639104964,
+              "h": 596.6111111111111
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "1",
+          "level": {
+            "key": "Q:7:2:4:1:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 1
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 82.1315913370998,
+              "w": 345,
+              "h": 563.7923728813558
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "2",
+          "level": {
+            "key": "Q:7:2:4:2:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 2
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 82.1315913370998,
+              "w": 345,
+              "h": 563.7923728813558
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "4",
+          "level": {
+            "key": "Q:7:2:4:4:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 4
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 82.1315913370998,
+              "w": 345,
+              "h": 563.7923728813558
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "8",
+          "level": {
+            "key": "Q:7:2:4:8:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 8
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 82.1315913370998,
+              "w": 345,
+              "h": 563.7923728813558
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "16",
+          "level": {
+            "key": "Q:7:2:4:16:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 16
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 82.1315913370998,
+              "w": 345,
+              "h": 563.7923728813558
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "32",
+          "level": {
+            "key": "Q:7:2:4:32:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 32
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 82.1315913370998,
+              "w": 345,
+              "h": 563.7923728813558
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "64",
+          "level": {
+            "key": "Q:7:2:4:64:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 64
+          },
+          "layout": {
+            "D": 48.728813559322035,
+            "tubeW": 60.42372881355932,
+            "tubeH": 219.76694915254237,
+            "gap": 10.720338983050848,
+            "pitch": 71.14406779661017,
+            "compact": false,
+            "minHit": 71.14406779661016,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 15,
+              "y": 82.1315913370998,
+              "w": 345,
+              "h": 563.7923728813558
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        }
+      ],
+      "modals": [
+        {
+          "name": "settings",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 115.0625,
+            "right": 343.6875,
+            "bottom": 696.921875
+          }
+        },
+        {
+          "name": "shop",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 73.078125,
+            "right": 343.6875,
+            "bottom": 738.90625
+          }
+        },
+        {
+          "name": "lab",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 238.0625,
+            "right": 343.6875,
+            "bottom": 573.9375
+          }
+        },
+        {
+          "name": "qa",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 73.078125,
+            "right": 343.6875,
+            "bottom": 738.90625
+          }
+        },
+        {
+          "name": "calendar",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 181.515625,
+            "right": 343.6875,
+            "bottom": 630.46875
+          }
+        },
+        {
+          "name": "dlb",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 73.078125,
+            "right": 343.6875,
+            "bottom": 738.90625
+          }
+        },
+        {
+          "name": "wlb",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 73.078125,
+            "right": 343.6875,
+            "bottom": 738.90625
+          }
+        },
+        {
+          "name": "streak7",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 321.625,
+            "right": 343.6875,
+            "bottom": 490.375
+          }
+        },
+        {
+          "name": "wheel",
+          "ok": true,
+          "rect": {
+            "left": 31.3125,
+            "top": 208.5,
+            "right": 343.6875,
+            "bottom": 603.5
+          }
+        }
+      ],
+      "checks": {
+        "lv1Timeline": [
+          {
+            "t": 0,
+            "ev": "commit"
+          },
+          {
+            "t": 0,
+            "ev": "pipe_clk"
+          },
+          {
+            "t": 222,
+            "ev": "land:0"
+          },
+          {
+            "t": 278,
+            "ev": "land:1"
+          },
+          {
+            "t": 314,
+            "ev": "land:2"
+          },
+          {
+            "t": 314,
+            "ev": "release"
+          },
+          {
+            "t": 314,
+            "ev": "pipe_success"
+          },
+          {
+            "t": 682,
+            "ev": "contact:EFFECT_stopper"
+          },
+          {
+            "t": 682,
+            "ev": "praise:Good!"
+          },
+          {
+            "t": 721,
+            "ev": "voice:01_good"
+          },
+          {
+            "t": 1715,
+            "ev": "win"
+          }
+        ],
+        "afterLv1": {
+          "level": 2,
+          "mainWins": 1,
+          "banner": true
+        },
+        "undo": {
+          "ok": true,
+          "before": 1,
+          "after": 0,
+          "undoLeft": 4
+        },
+        "addTube": {
+          "tubes": 4,
+          "added": 1
+        },
+        "autoWin": {
+          "timeline": [
+            {
+              "t": 324,
+              "ev": "pipe_success"
+            },
+            {
+              "t": 349,
+              "ev": "contact:EFFECT_stopper"
+            },
+            {
+              "t": 349,
+              "ev": "praise:Perfect!"
+            },
+            {
+              "t": 375,
+              "ev": "voice:06_perfect"
+            },
+            {
+              "t": 675,
+              "ev": "contact:EFFECT_stopper"
+            },
+            {
+              "t": 675,
+              "ev": "praise:Perfect!"
+            },
+            {
+              "t": 725,
+              "ev": "voice:06_perfect"
+            },
+            {
+              "t": 1725,
+              "ev": "win"
+            }
+          ],
+          "maxFrameMs": 1.0306061845055714,
+          "pools": {
+            "confetti": 120,
+            "sparkle": 0,
+            "flyStars": 0
+          },
+          "stars": 36
+        },
+        "homeOverlaps": {
+          "overlaps": [],
+          "offscreen": []
+        },
+        "lightTheme": {
+          "hud": "rgb(25, 30, 45)",
+          "light": true
+        },
+        "rewarded": {
+          "tubes": 6,
+          "rvTs": true,
+          "log": [
+            {
+              "kind": "rewarded",
+              "placement": "add_tube",
+              "outcome": "Granted",
+              "t": 1798073290083
+            }
+          ]
+        },
+        "rewardedFail": {
+          "tubes": 6,
+          "toast": "Ad not ready, please try again later"
+        },
+        "gestures": {
+          "multiTouchSelected": 0,
+          "expected": 0,
+          "dragCancelSelected": -1
+        },
+        "deadlock": {
+          "tip": true,
+          "fullscreen": true,
+          "afterAddTube": 4
+        },
+        "interstitial": {
+          "lv5": {
+            "shown": false,
+            "last": {
+              "point": "show_beforenext",
+              "ok": false,
+              "reason": "newbie_protect",
+              "t": 1798073305466
+            }
+          },
+          "lv6": {
+            "shown": true,
+            "last": {
+              "point": "show_beforenext",
+              "ok": true,
+              "reason": null,
+              "t": 1798073318626
+            }
+          },
+          "lv7": {
+            "shown": false,
+            "last": {
+              "point": "show_beforenext",
+              "ok": false,
+              "reason": "show_gap_s",
+              "t": 1798073331285
+            }
+          },
+          "lv8": {
+            "shown": true,
+            "last": {
+              "point": "show_beforenext",
+              "ok": true,
+              "reason": null,
+              "t": 1798073405510
+            }
+          },
+          "rvOfftime": {
+            "shown": false,
+            "last": {
+              "point": "show_beforenext",
+              "ok": false,
+              "reason": "rv_offtime",
+              "t": 1798073509508
+            }
+          }
+        },
+        "images": {
+          "failed": [],
+          "loaded": 50,
+          "broken": []
+        },
+        "audio": {
+          "loaded": 20,
+          "failed": []
+        }
+      },
+      "errors": [],
+      "notFound": [],
+      "external": []
+    },
+    {
+      "viewport": "1024x768",
+      "boards": [
+        {
+          "board": "deadlock",
+          "level": {
+            "key": "Q:3:2:4:0:dl",
+            "tubes": 3,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 60,
+            "tubeW": 74.4,
+            "tubeH": 270.59999999999997,
+            "gap": 81.84000000000002,
+            "pitch": 156.24,
+            "compact": false,
+            "minHit": 156.23999999999995,
+            "rows": [
+              3
+            ],
+            "envelope": {
+              "x": 318.55999999999995,
+              "y": 163,
+              "w": 386.88,
+              "h": 345.59999999999997
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "five",
+          "level": {
+            "key": "Q:3:2:4:0:qa",
+            "tubes": 5,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 60,
+            "tubeW": 74.4,
+            "tubeH": 270.59999999999997,
+            "gap": 30.160000000000007,
+            "pitch": 104.56000000000002,
+            "compact": false,
+            "minHit": 104.56,
+            "rows": [
+              5
+            ],
+            "envelope": {
+              "x": 265.67999999999995,
+              "y": 163,
+              "w": 492.6400000000001,
+              "h": 345.59999999999997
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "dense14",
+          "level": {
+            "key": "Q:12:2:4:0:qa",
+            "tubes": 14,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 20.168401037165097,
+            "pitch": 76.11308556611928,
+            "compact": false,
+            "minHit": 76.11308556611925,
+            "rows": [
+              7,
+              7
+            ],
+            "envelope": {
+              "x": 255.68840103716508,
+              "y": 74.80000000000004,
+              "w": 512.62319792567,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "max15",
+          "level": {
+            "key": "Q:12:3:4:0:qa",
+            "tubes": 15,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 9.925669835782195,
+            "pitch": 65.87035436473639,
+            "compact": false,
+            "minHit": 65.87035436473633,
+            "rows": [
+              8,
+              7
+            ],
+            "envelope": {
+              "x": 253.4814174589456,
+              "y": 74.80000000000004,
+              "w": 517.0371650821089,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "max14x8",
+          "level": {
+            "key": "Q:12:2:8:0:qa",
+            "tubes": 14,
+            "capacity": 8,
+            "flags": 0
+          },
+          "layout": {
+            "D": 26.244343891402714,
+            "tubeW": 32.542986425339365,
+            "tubeH": 227.53846153846152,
+            "gap": 35.797285067873304,
+            "pitch": 68.34027149321267,
+            "compact": false,
+            "minHit": 68.34027149321264,
+            "rows": [
+              7,
+              7
+            ],
+            "envelope": {
+              "x": 290.7076923076923,
+              "y": 74.80000000000004,
+              "w": 442.58461538461535,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "tall6",
+          "level": {
+            "key": "S:6:3",
+            "tubes": 10,
+            "capacity": 6,
+            "flags": 0
+          },
+          "layout": {
+            "D": 33.18499682136046,
+            "tubeW": 41.149396058486964,
+            "tubeH": 218.6891290527654,
+            "gap": 45.26433566433566,
+            "pitch": 86.41373172282263,
+            "compact": false,
+            "minHit": 86.4137317228226,
+            "rows": [
+              5,
+              5
+            ],
+            "envelope": {
+              "x": 318.5978385251113,
+              "y": 74.80000000000005,
+              "w": 386.8043229497776,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "tall8",
+          "level": {
+            "key": "S:8:5",
+            "tubes": 11,
+            "capacity": 8,
+            "flags": 0
+          },
+          "layout": {
+            "D": 26.244343891402714,
+            "tubeW": 32.542986425339365,
+            "tubeH": 227.53846153846152,
+            "gap": 35.797285067873304,
+            "pitch": 68.34027149321267,
+            "compact": false,
+            "minHit": 68.34027149321264,
+            "rows": [
+              6,
+              5
+            ],
+            "envelope": {
+              "x": 324.8778280542987,
+              "y": 74.80000000000004,
+              "w": 374.24434389140265,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "water",
+          "level": {
+            "key": "Q:5:2:4:0:water",
+            "tubes": 7,
+            "capacity": 4,
+            "flags": 0
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 61.539152981849604,
+            "pitch": 117.4838375108038,
+            "compact": false,
+            "minHit": 117.48383751080371,
+            "rows": [
+              4,
+              3
+            ],
+            "envelope": {
+              "x": 307.8019014693172,
+              "y": 74.80000000000004,
+              "w": 408.3961970613655,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "1",
+          "level": {
+            "key": "Q:7:2:4:1:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 1
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 45.53942955920485,
+            "pitch": 101.48411408815903,
+            "compact": false,
+            "minHit": 101.484114088159,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 281.05942955920483,
+              "y": 74.80000000000004,
+              "w": 461.8811408815904,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "2",
+          "level": {
+            "key": "Q:7:2:4:2:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 2
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 45.53942955920485,
+            "pitch": 101.48411408815903,
+            "compact": false,
+            "minHit": 101.484114088159,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 281.05942955920483,
+              "y": 74.80000000000004,
+              "w": 461.8811408815904,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "4",
+          "level": {
+            "key": "Q:7:2:4:4:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 4
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 45.53942955920485,
+            "pitch": 101.48411408815903,
+            "compact": false,
+            "minHit": 101.484114088159,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 281.05942955920483,
+              "y": 74.80000000000004,
+              "w": 461.8811408815904,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "8",
+          "level": {
+            "key": "Q:7:2:4:8:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 8
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 45.53942955920485,
+            "pitch": 101.48411408815903,
+            "compact": false,
+            "minHit": 101.484114088159,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 281.05942955920483,
+              "y": 74.80000000000004,
+              "w": 461.8811408815904,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "16",
+          "level": {
+            "key": "Q:7:2:4:16:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 16
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 45.53942955920485,
+            "pitch": 101.48411408815903,
+            "compact": false,
+            "minHit": 101.484114088159,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 281.05942955920483,
+              "y": 74.80000000000004,
+              "w": 461.8811408815904,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "32",
+          "level": {
+            "key": "Q:7:2:4:32:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 32
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 45.53942955920485,
+            "pitch": 101.48411408815903,
+            "compact": false,
+            "minHit": 101.484114088159,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 281.05942955920483,
+              "y": 74.80000000000004,
+              "w": 461.8811408815904,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        },
+        {
+          "board": "64",
+          "level": {
+            "key": "Q:7:2:4:64:lab",
+            "tubes": 9,
+            "capacity": 4,
+            "flags": 64
+          },
+          "layout": {
+            "D": 45.11668107173725,
+            "tubeW": 55.944684528954184,
+            "tubeH": 203.47623163353498,
+            "gap": 45.53942955920485,
+            "pitch": 101.48411408815903,
+            "compact": false,
+            "minHit": 101.484114088159,
+            "rows": [
+              5,
+              4
+            ],
+            "envelope": {
+              "x": 281.05942955920483,
+              "y": 74.80000000000004,
+              "w": 461.8811408815904,
+              "h": 521.9999999999999
+            }
+          },
+          "overlaps": [],
+          "errors": 0
+        }
+      ],
+      "modals": [
+        {
+          "name": "settings",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 97.5,
+            "right": 772,
+            "bottom": 670.484375
+          }
+        },
+        {
+          "name": "shop",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 69.125,
+            "right": 772,
+            "bottom": 698.875
+          }
+        },
+        {
+          "name": "lab",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 220.328125,
+            "right": 772,
+            "bottom": 547.671875
+          }
+        },
+        {
+          "name": "qa",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 69.125,
+            "right": 772,
+            "bottom": 698.875
+          }
+        },
+        {
+          "name": "calendar",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 83.84375,
+            "right": 772,
+            "bottom": 684.140625
+          }
+        },
+        {
+          "name": "dlb",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 69.125,
+            "right": 772,
+            "bottom": 698.875
+          }
+        },
+        {
+          "name": "wlb",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 69.125,
+            "right": 772,
+            "bottom": 698.875
+          }
+        },
+        {
+          "name": "streak7",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 305.140625,
+            "right": 772,
+            "bottom": 462.859375
+          }
+        },
+        {
+          "name": "wheel",
+          "ok": true,
+          "rect": {
+            "left": 252,
+            "top": 112.03125,
+            "right": 772,
+            "bottom": 655.953125
+          }
+        }
+      ],
+      "checks": {
+        "lv1Timeline": [
+          {
+            "t": 0,
+            "ev": "commit"
+          },
+          {
+            "t": 0,
+            "ev": "pipe_clk"
+          },
+          {
+            "t": 229,
+            "ev": "land:0"
+          },
+          {
+            "t": 268,
+            "ev": "land:1"
+          },
+          {
+            "t": 315,
+            "ev": "land:2"
+          },
+          {
+            "t": 315,
+            "ev": "release"
+          },
+          {
+            "t": 315,
+            "ev": "pipe_success"
+          },
+          {
+            "t": 675,
+            "ev": "contact:EFFECT_stopper"
+          },
+          {
+            "t": 675,
+            "ev": "praise:Good!"
+          },
+          {
+            "t": 717,
+            "ev": "voice:01_good"
+          },
+          {
+            "t": 1711,
+            "ev": "win"
+          }
+        ],
+        "afterLv1": {
+          "level": 2,
+          "mainWins": 1,
+          "banner": true
+        },
+        "undo": {
+          "ok": true,
+          "before": 1,
+          "after": 0,
+          "undoLeft": 4
+        },
+        "addTube": {
+          "tubes": 4,
+          "added": 1
+        },
+        "autoWin": {
+          "timeline": [
+            {
+              "t": 329,
+              "ev": "pipe_success"
+            },
+            {
+              "t": 329,
+              "ev": "contact:EFFECT_stopper"
+            },
+            {
+              "t": 329,
+              "ev": "praise:Perfect!"
+            },
+            {
+              "t": 367,
+              "ev": "voice:06_perfect"
+            },
+            {
+              "t": 673,
+              "ev": "contact:EFFECT_stopper"
+            },
+            {
+              "t": 673,
+              "ev": "praise:Perfect!"
+            },
+            {
+              "t": 728,
+              "ev": "voice:06_perfect"
+            },
+            {
+              "t": 1713,
+              "ev": "win"
+            }
+          ],
+          "maxFrameMs": 1.0727735935564493,
+          "pools": {
+            "confetti": 120,
+            "sparkle": 0,
+            "flyStars": 0
+          },
+          "stars": 36
+        },
+        "homeOverlaps": {
+          "overlaps": [],
+          "offscreen": []
+        },
+        "lightTheme": {
+          "hud": "rgb(25, 30, 45)",
+          "light": true
+        },
+        "rewarded": {
+          "tubes": 6,
+          "rvTs": true,
+          "log": [
+            {
+              "kind": "rewarded",
+              "placement": "add_tube",
+              "outcome": "Granted",
+              "t": 1798073408357
+            }
+          ]
+        },
+        "rewardedFail": {
+          "tubes": 6,
+          "toast": "Ad not ready, please try again later"
+        },
+        "gestures": {
+          "multiTouchSelected": 0,
+          "expected": 0,
+          "dragCancelSelected": -1
+        },
+        "deadlock": {
+          "tip": true,
+          "fullscreen": true,
+          "afterAddTube": 4
+        },
+        "images": {
+          "failed": [],
+          "loaded": 50,
+          "broken": []
+        },
+        "audio": {
+          "loaded": 20,
+          "failed": []
+        }
+      },
+      "errors": [],
+      "notFound": [],
+      "external": []
+    }
+  ],
+  "summary": {
+    "viewports": [
+      "360x640",
+      "375x812",
+      "1024x768"
+    ],
+    "boardOverlaps": [],
+    "minHitCss": 42.194764397905715,
+    "minBallCss": 23.462376403552874,
+    "homeOverlaps": [],
+    "homeOffscreen": [],
+    "modalsOutOfViewport": [],
+    "consoleErrors": [],
+    "notFound": [],
+    "externalRequests": [],
+    "brokenImages": [],
+    "gestures": [
+      {
+        "multiTouchSelected": 0,
+        "expected": 0,
+        "dragCancelSelected": -1
+      },
+      {
+        "multiTouchSelected": 0,
+        "expected": 0,
+        "dragCancelSelected": -1
+      },
+      {
+        "multiTouchSelected": 0,
+        "expected": 0,
+        "dragCancelSelected": -1
+      }
+    ],
+    "deadlock": [
+      {
+        "tip": true,
+        "fullscreen": true,
+        "afterAddTube": 4
+      },
+      {
+        "tip": true,
+        "fullscreen": true,
+        "afterAddTube": 4
+      },
+      {
+        "tip": true,
+        "fullscreen": true,
+        "afterAddTube": 4
+      }
+    ],
+    "interstitial": {
+      "lv5": {
+        "shown": false,
+        "last": {
+          "point": "show_beforenext",
+          "ok": false,
+          "reason": "newbie_protect",
+          "t": 1798073305466
+        }
+      },
+      "lv6": {
+        "shown": true,
+        "last": {
+          "point": "show_beforenext",
+          "ok": true,
+          "reason": null,
+          "t": 1798073318626
+        }
+      },
+      "lv7": {
+        "shown": false,
+        "last": {
+          "point": "show_beforenext",
+          "ok": false,
+          "reason": "show_gap_s",
+          "t": 1798073331285
+        }
+      },
+      "lv8": {
+        "shown": true,
+        "last": {
+          "point": "show_beforenext",
+          "ok": true,
+          "reason": null,
+          "t": 1798073405510
+        }
+      },
+      "rvOfftime": {
+        "shown": false,
+        "last": {
+          "point": "show_beforenext",
+          "ok": false,
+          "reason": "rv_offtime",
+          "t": 1798073509508
+        }
+      }
+    },
+    "interstitialScriptOk": true,
+    "gesturesOk": true,
+    "deadlockOk": true,
+    "pass": true
+  }
+}
