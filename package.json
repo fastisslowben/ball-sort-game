@@ -1,0 +1,22 @@
+{
+  "name": "color-ball-sort",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Color Ball Sort - original offline Web H5 ball sorting puzzle (Claude branch)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "assets:art": "python3 tools/process_art.py",
+    "assets:audio": "node tools/gen_audio.mjs",
+    "qa:viewports": "node tools/qa_viewports.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.59.1",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8"
+  }
+}
