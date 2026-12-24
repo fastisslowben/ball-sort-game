@@ -34,6 +34,7 @@ export class Sound {
   private channels: Channel[] = []
   private voice?: Channel
   private fading?: Channel
+  private retiring = new Set<{ source: AudioBufferSourceNode; gain: GainNode }>()
   private voiceTicket = 0
   private voiceFreeAt = 0
   private last = new Map<string, number>()
@@ -53,7 +54,7 @@ export class Sound {
     if (!this.ctx) {
       if (typeof AudioContext === 'undefined') return
       try {
-        this.ctx = new AudioContext({ latencyHint: 'interactive' })
+        this.ctx = new AudioContext({ latencyHint: 'balanced' })
       } catch {
         return
       }
@@ -172,9 +173,29 @@ export class Sound {
     this.last.set(cue, now)
     const rate = pitch ?? (cue === 'ball' ? this.ladder.land(now) : 1)
     const level = Math.max(0, Math.min(volume, 1))
+    const audioNow = ctx.currentTime
     if (lane.source) {
-      lane.source.disconnect()
-      lane.source.stop()
+      // Ramp the preempted cue to zero over 5 ms on its own GainNode to avoid DC-step clicks.
+      const oldSource = lane.source
+      const oldGain = lane.gain
+      const entry = { source: oldSource, gain: oldGain }
+      this.retiring.add(entry)
+      ramp(oldGain.gain, 0, audioNow, 0.005)
+      oldSource.onended = () => {
+        this.retiring.delete(entry)
+        oldSource.disconnect()
+        oldGain.disconnect()
+      }
+      try {
+        oldSource.stop(audioNow + 0.005)
+      } catch {
+        this.retiring.delete(entry)
+        oldSource.disconnect()
+        oldGain.disconnect()
+      }
+      const freshGain = ctx.createGain()
+      freshGain.connect(this.output!)
+      lane.gain = freshGain
     }
     const source = ctx.createBufferSource()
     source.buffer = this.effect(cue)
@@ -182,7 +203,8 @@ export class Sound {
     lane.priority = priority
     lane.start = now
     lane.source = source
-    lane.gain.gain.value = level
+    lane.gain.gain.cancelScheduledValues(audioNow)
+    lane.gain.gain.setValueAtTime(level, audioNow)
     source.connect(lane.gain)
     source.onended = () => {
       source.disconnect()
@@ -250,8 +272,22 @@ export class Sound {
     this.fading = undefined
     this.stopVoice(0)
     this.voiceFreeAt = 0
+    for (const item of this.retiring) {
+      try {
+        item.source.stop()
+      } catch {
+        /* Already stopped */
+      }
+      item.source.disconnect()
+      item.gain.disconnect()
+    }
+    this.retiring.clear()
     for (const lane of this.channels) {
-      lane.source?.stop()
+      try {
+        lane.source?.stop()
+      } catch {
+        /* Already stopped */
+      }
       lane.source = undefined
     }
     this.last.clear()

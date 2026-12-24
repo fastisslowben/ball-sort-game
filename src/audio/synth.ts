@@ -25,16 +25,38 @@ export function synth(name: Cue): Float32Array<ArrayBuffer> {
   const out = new Float32Array(Math.round((ms * sampleRate) / 1000))
   let seed = 2187
   const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647
-  function note(start: number, length: number, hz: number, volume = 1, target = hz, decay = 5) {
+  function note(
+    start: number,
+    length: number,
+    hz: number,
+    volume = 1,
+    target = hz,
+    decay = 5,
+    attackMs = (48 / sampleRate) * 1000,
+  ) {
     const first = Math.round((start * sampleRate) / 1000)
     const count = Math.min(out.length - first, Math.round((length * sampleRate) / 1000))
-    let noise = 0
+    const attackSamples = Math.max(1, Math.round((attackMs * sampleRate) / 1000))
+    const releaseSamples = Math.min(200, Math.max(1, Math.floor(count * 0.45)))
+    // Cascaded 2nd-order low-pass filter keeps noise textures warm and hiss-free.
+    let lp1 = 0
+    let lp2 = 0
+    const alpha = 0.14
     for (let i = 0; i < count; i++) {
       const u = i / count
-      const attack = Math.min(1, i / 48)
-      const release = Math.min(1, (count - i - 1) / 200)
+      const attack = i < attackSamples ? 0.5 - 0.5 * Math.cos((Math.PI * i) / attackSamples) : 1
+      const rem = count - i - 1
+      const release = rem < releaseSamples ? 0.5 - 0.5 * Math.cos((Math.PI * rem) / releaseSamples) : 1
       const phase = ((2 * Math.PI * i) / sampleRate) * (hz + 0.5 * (target - hz) * u)
-      const wave = hz ? Math.sin(phase) : (noise = noise * 0.77 + 0.23 * (2 * random() - 1))
+      let wave: number
+      if (hz) {
+        wave = Math.sin(phase)
+      } else {
+        const white = 2 * random() - 1
+        lp1 += alpha * (white - lp1)
+        lp2 += alpha * (lp1 - lp2)
+        wave = lp2 * 2.2
+      }
       out[first + i] += wave * volume * attack * release * Math.exp(-u * decay)
     }
   }
@@ -45,8 +67,8 @@ export function synth(name: Cue): Float32Array<ArrayBuffer> {
   }
   switch (name) {
     case 'pipe_clk':
-      note(0, ms, 1110, 1, 735, 3)
-      note(0, 12, 0, 0.7)
+      note(0, ms, 1080, 1, 740, 3.2, 2)
+      note(0, 11, 1980, 0.34, 1460, 4.5, 2)
       break
     case 'ball':
       bell(0, 932.33, ms)
@@ -80,27 +102,27 @@ export function synth(name: Cue): Float32Array<ArrayBuffer> {
     case 'limit_vine_break':
       for (let i = 0; i < (name === 'vine' ? 14 : 5); i++) {
         const at = i * 57 + random() * 20
-        note(at, 151, 0, 1.3)
-        note(at, 48, 180 + random() * 380, 0.37, 110)
+        note(at, 151, 0, 0.65)
+        note(at, 48, 180 + random() * 380, 0.46, 110)
       }
       break
     case 'curtain_open':
       for (let i = 0; i < 9; i++) {
-        note(i * 29, 184, 0, 0.5)
-        note(i * 29, 184, 260 + i * 63, 0.095, 540 + i * 69)
+        note(i * 29, 184, 0, 0.32)
+        note(i * 29, 184, 260 + i * 63, 0.14, 540 + i * 69)
       }
       break
     case 'ice_crack':
       for (let i = 0; i < 12; i++) {
-        note(i * 13, 47, 0)
-        bell(i * 13, 870 + random() * 1590, 157, 0.36)
+        note(i * 13, 47, 0, 0.42)
+        bell(i * 13, 870 + random() * 1590, 157, 0.42)
       }
       break
     case 'water_splash':
-      note(0, ms, 0, 1.1)
+      note(0, ms, 0, 0.55)
       for (let i = 0; i < 13; i++) {
         const hz = 163 + random() * 361
-        note(i * 42, 140, hz, 0.42, hz * 2.6, 3)
+        note(i * 42, 140, hz, 0.46, hz * 2.6, 3)
       }
       break
     case 'invalid_bump':

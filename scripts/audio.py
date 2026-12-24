@@ -1,4 +1,5 @@
 """Recreate the six embedded audio files. Python + numpy, say, ffmpeg."""
+import sys
 from pathlib import Path
 from subprocess import check_output, run
 from tempfile import TemporaryDirectory
@@ -95,6 +96,14 @@ PHRASES = [
 ]
 
 
+def lowpass2(x, cutoff):
+    """Causal 2nd-order Butterworth low-pass filter at RATE Hz."""
+    n = 1 << (len(x) + 4096 - 1).bit_length()
+    f = np.fft.rfftfreq(n, 1 / RATE) / cutoff
+    h = 1 / (1 - f**2 + 1j * np.sqrt(2) * f)
+    return np.fft.irfft(np.fft.rfft(x, n) * h, n)[:len(x)]
+
+
 def piano():
     track = np.zeros(RATE * 140)
     tone_cache = {}
@@ -105,8 +114,9 @@ def piano():
         if key not in tone_cache:
             t = np.arange(5 * RATE) / RATE
             freq = 440 * 2**((key - 69) / 12)
-            hammer = np.convolve(RNG.normal(size=len(t)), np.ones(11) / 11, 'same')
-            wave = .065 * hammer * np.exp(-115 * t)
+            hammer = lowpass2(RNG.normal(size=len(t)), 650)
+            hammer /= np.std(hammer) + 1e-12
+            wave = .012 * hammer * np.exp(-130 * t)
             for n, gain in enumerate((1, .52, .28, .155, .065, .027, .037, .013), 1):
                 omega = 2 * np.pi * n * freq * np.sqrt(1 + .000135 * n**2)
                 partial = .61 * np.sin(omega * t) + .39 * np.sin(omega * 1.0014 * t)
@@ -124,7 +134,8 @@ def piano():
 
     bar = 0
     for section, (chords, melodies) in enumerate(PHRASES):
-        for chord, melody in zip(chords, melodies, strict=True):
+        assert len(chords) == len(melodies)
+        for chord, melody in zip(chords, melodies):
             onset = 4 * bar + .061
             dynamics = (.92, .97, 1.03, .93, .81)[section]
             bass = CHORDS[chord]
@@ -138,12 +149,21 @@ def piano():
                     strike(onset + .026 + i * 2/3, key, (.86 if i % 3 == 0 else .71) * dynamics, length * 2/3 + .32)
             bar += 1
     assert bar == 35
-    # Circular early reflections and a soft room tail, carried over the repeat.
+    # Circular damped early reflections and a silky 2nd-order low-passed room tail.
     room = np.zeros_like(track)
-    t = np.arange(int(1.8 * RATE)) / RATE
-    room[:len(t)] = RNG.normal(0, .0023, len(t)) * np.exp(-3.4 * t)
-    room[:940] = 0
-    room[[0, 1200, 2676, 3911]] = (1, .105, .068, .044)
+    t = np.arange(int(1.6 * RATE)) / RATE
+    tail = RNG.normal(size=len(t)) * np.exp(-3.8 * t)
+    tail = lowpass2(tail, 950)
+    tail[:940] = 0
+    tail[940:1900] *= np.linspace(0, 1, 960)
+    tail[-2400:] *= np.linspace(1, 0, 2400)
+    tail *= .025 / (np.linalg.norm(tail) + 1e-12)
+    room[:len(t)] = tail
+    early = np.zeros(12000)
+    for tap, gain in ((1200, .095), (2676, .062), (3911, .042), (5623, .026), (7649, .016)):
+        early[tap] = gain
+    room[:len(early)] += lowpass2(early, 2200)
+    room[0] = 1.0
     track = np.fft.irfft(np.fft.rfft(track) * np.fft.rfft(room))
     track = np.tanh(track * .81 / abs(track).max())
     track[:640] *= np.linspace(0, 1, 640)
@@ -152,5 +172,8 @@ def piano():
 
 
 if __name__ == '__main__':
-    praise()
-    piano()
+    targets = set(sys.argv[1:]) or {'praise', 'piano'}
+    if 'praise' in targets:
+        praise()
+    if 'piano' in targets:
+        piano()

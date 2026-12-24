@@ -55,3 +55,37 @@ test('embedded recordings have 48 kHz mono MPEG frames and no ID3 tags', () => {
     assert.ok(data.length > (clip === 'piano' ? 1600000 : 5000))
   }
 })
+
+function hpEnergyRatio(samples: Float32Array, cutoffHz: number) {
+  const rc = 1 / (2 * Math.PI * cutoffHz)
+  const a = rc / (rc + 1 / sampleRate)
+  let total = 0
+  let high = 0
+  let x1 = 0
+  let y1 = 0
+  let x2 = 0
+  let y2 = 0
+  for (let i = 0; i < samples.length; i++) {
+    const x = samples[i]
+    total += x * x
+    const h1 = a * (y1 + x - x1)
+    x1 = x
+    y1 = h1
+    const h2 = a * (y2 + h1 - x2)
+    x2 = h1
+    y2 = h2
+    high += h2 * h2
+  }
+  return high / (total + 1e-18)
+}
+
+test('pipe_clk has no broadband hiss and filtered noise cues stay smooth with zero clipping', () => {
+  for (const cue of Object.keys(rates) as Cue[]) {
+    const data = synth(cue)
+    for (let i = 0; i < data.length; i++) assert.ok(Math.abs(data[i]) < 0.999, `${cue} clipped`)
+  }
+  assert.ok(hpEnergyRatio(synth('pipe_clk'), 4000) < 0.005, 'pipe_clk >4kHz energy too high')
+  for (const cue of ['vine', 'limit_vine_break', 'curtain_open', 'ice_crack', 'water_splash'] as Cue[]) {
+    assert.ok(hpEnergyRatio(synth(cue), 8000) < 0.02, `${cue} >8kHz energy too high`)
+  }
+})
