@@ -1,12 +1,12 @@
-// Canvas 2D renderer: themed background, two-layer glass tubes (back wall behind balls,
-// highlight glass in front), 12-color balls with skins / color-blind glyphs, variant
+// Canvas 2D renderer: themed background, two-layer 2D outline tubes (faint cavity behind the
+// balls, thin outline wall + capsule lip in front), 13-color vector candy balls with skins / color-blind glyphs, variant
 // overlays, seal effects, particles, fly-stars and camera micro-shake.
-import { BALL_COLORS, GEOMETRY, LIGHT_THEME_BALL_OUTLINE, LIGHT_THEME_TUBE_SHADE, TIMING, type ThemeRecipe } from '../core/constants';
+import { BALL_COLORS, DARK_THEME_TUBE_SHADE, GEOMETRY, LIGHT_THEME_BALL_OUTLINE, LIGHT_THEME_TUBE_SHADE, TIMING, type ThemeRecipe } from '../core/constants';
 import { FullTubeEffectId, type BallInstance } from '../core/types';
 import type { GameController } from '../systems/gameController';
 import type { BoardLayout } from '../systems/layoutEngine';
 import { hoverCenter, slotCenter } from '../systems/layoutEngine';
-import { Assets, TUBE_TEXTURES, tinted } from './assets';
+import { Assets, tinted } from './assets';
 import { Easing, sampleMotion } from './motion';
 import { fourPoint } from './particles';
 
@@ -110,8 +110,8 @@ export class BoardRenderer {
         ctx.beginPath();
         ctx.ellipse(t.cx, t.y + 1, t.w * 0.62, L.D * 0.2, 0, 0, Math.PI * 2);
         ctx.stroke();
-        ctx.fillStyle = hexA(selColor, breath * 0.25);
-        roundTubePath(ctx, t.x, t.y, t.w, t.h);
+        ctx.fillStyle = hexA(selColor, breath * 0.12);
+        tubeBodyPath(ctx, t.x, t.y, t.w, t.h, skin.tubeTexture);
         ctx.fill();
       }
       if (eligible && eligible.has(i)) {
@@ -231,60 +231,84 @@ export class BoardRenderer {
     }
   }
 
-  private drawTubeBack(t: BoardLayout['tubes'][number], skin: RenderSkin, D: number): void {
+  /** V2 back plate (behind balls): faint dark cavity + thin inner-edge shadow, clear middle */
+  private drawTubeBack(t: BoardLayout['tubes'][number], skin: RenderSkin, _D: number): void {
     const ctx = this.ctx;
-    roundTubePath(ctx, t.x, t.y, t.w, t.h);
-    ctx.fillStyle = hexA(skin.theme.tubeWall, skin.theme.light ? 0.16 : 0.14);
+    const light = skin.theme.light;
+    const style = skin.tubeTexture;
+    tubeBodyPath(ctx, t.x, t.y, t.w, t.h, style);
+    ctx.fillStyle = light ? LIGHT_THEME_TUBE_SHADE : DARK_THEME_TUBE_SHADE;
     ctx.fill();
-    ctx.fillStyle = 'rgba(255,255,255,0.08)'; // inner haze
-    ctx.fill();
-    if (skin.theme.light) {
-      ctx.fillStyle = LIGHT_THEME_TUBE_SHADE;
-      ctx.fill();
-    }
-    // concave inner shadow at the top
-    const g = ctx.createLinearGradient(0, t.y, 0, t.y + D * 0.8);
-    g.addColorStop(0, 'rgba(0,0,0,0.18)');
-    g.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = g;
-    ctx.fill();
+    ctx.save();
+    ctx.clip();
+    const lw = tubeLine(t.w);
+    ctx.strokeStyle = light ? 'rgba(18,36,48,0.12)' : 'rgba(6,4,24,0.22)';
+    ctx.lineWidth = lw * 3;
+    ctx.stroke();
+    ctx.restore();
   }
 
-  private drawTubeFront(t: BoardLayout['tubes'][number], skin: RenderSkin, D: number): void {
+  /** V2 front layer: only the clean thin outline wall + capsule lip — nothing over the balls */
+  private drawTubeFront(t: BoardLayout['tubes'][number], skin: RenderSkin, _D: number): void {
     const ctx = this.ctx;
-    const img = this.assets.get(TUBE_TEXTURES[skin.tubeTexture] ?? 'tube_crystal');
+    const style = skin.tubeTexture;
+    const wall = hueRotateHex(skin.theme.tubeWall, skin.tubeHue);
+    const hi = hueRotateHex(skin.theme.tubeHi, skin.tubeHue);
+    const lw = tubeLine(t.w);
+    const r = style === 3 ? t.w * 0.28 : t.w / 2;
     ctx.save();
-    roundTubePath(ctx, t.x, t.y, t.w, t.h);
-    ctx.strokeStyle = hexA(skin.theme.tubeWall, skin.theme.light ? 0.85 : 0.75);
-    ctx.lineWidth = Math.max(1.5, D * 0.06);
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    tubeBodyPath(ctx, t.x, t.y, t.w, t.h, style);
+    ctx.strokeStyle = wall;
+    ctx.lineWidth = lw;
     ctx.stroke();
-    if (img) {
-      const src = tinted(img, skin.tubeHue, this.tintCache, 'tube' + skin.tubeTexture);
-      // 9-slice (vertical 3-slice): fixed caps, stretched body → fits 4 / 6 / 8 ball tubes
-      const iw = img.naturalWidth;
-      const ih = img.naturalHeight;
-      const cap = Math.round(ih * 0.14);
-      const dcap = Math.min(t.h * 0.3, (cap * t.w) / iw);
-      ctx.globalAlpha *= skin.theme.light ? 0.6 : 0.7;
-      const ow = t.w * 1.12;
-      const ox = t.cx - ow / 2;
-      const oy = t.y - D * 0.08;
-      const oh = t.h + D * 0.1;
-      ctx.drawImage(src, 0, 0, iw, cap, ox, oy, ow, dcap);
-      ctx.drawImage(src, 0, cap, iw, ih - cap * 2, ox, oy + dcap, ow, oh - dcap * 2);
-      ctx.drawImage(src, 0, ih - cap, iw, cap, ox, oy + oh - dcap, ow, dcap);
+    // outer-edge highlight on the left wall
+    ctx.strokeStyle = hi;
+    ctx.lineWidth = Math.max(1, lw * 0.4);
+    ctx.beginPath();
+    ctx.moveTo(t.x - lw * 0.32, t.y + lw * 2.4);
+    ctx.lineTo(t.x - lw * 0.32, t.y + t.h - r);
+    ctx.stroke();
+    if (style === 1) {
+      // frosted: faint inner pinstripes hugging the walls (never across the balls)
+      ctx.strokeStyle = hexA(skin.theme.tubeHi, 0.4);
+      ctx.lineWidth = Math.max(1, lw * 0.35);
+      const ins = lw * 1.6;
+      ctx.beginPath();
+      ctx.moveTo(t.x + ins, t.y + lw * 3);
+      ctx.lineTo(t.x + ins, t.y + t.h - r);
+      ctx.moveTo(t.x + t.w - ins, t.y + lw * 3);
+      ctx.lineTo(t.x + t.w - ins, t.y + t.h - r);
+      ctx.stroke();
+    } else if (style === 2) {
+      // flask: short graduation ticks on the right wall
+      ctx.strokeStyle = wall;
+      ctx.lineWidth = Math.max(1, lw * 0.6);
+      ctx.beginPath();
+      for (let k = 0; k < 4; k++) {
+        const y = t.y + t.h * (0.28 + 0.14 * k);
+        ctx.moveTo(t.x + t.w - lw * 2.6, y);
+        ctx.lineTo(t.x + t.w, y);
+      }
+      ctx.stroke();
     }
-    // left vertical specular band (front glass layer)
-    const g = ctx.createLinearGradient(t.x, 0, t.x + t.w, 0);
-    g.addColorStop(0.08, 'rgba(255,255,255,0.0)');
-    g.addColorStop(0.16, 'rgba(255,255,255,0.22)');
-    g.addColorStop(0.26, 'rgba(255,255,255,0.0)');
-    g.addColorStop(0.88, 'rgba(255,255,255,0.0)');
-    g.addColorStop(0.93, 'rgba(255,255,255,0.12)');
-    ctx.fillStyle = g;
-    ctx.globalAlpha = 1;
-    roundTubePath(ctx, t.x, t.y + D * 0.15, t.w, t.h - D * 0.3);
-    ctx.fill();
+    // flat capsule lip (flares 6 % each side, no perspective ellipse)
+    const lips = style === 2 ? [t.y, t.y + lw * 3] : [t.y];
+    for (const ly of lips) {
+      const lh = Math.max(3, lw * 2.2);
+      const lx = t.x - t.w * 0.06;
+      const lwid = t.w * 1.12;
+      capsule(ctx, lx, ly - lh / 2, lwid, lh);
+      ctx.fillStyle = wall;
+      ctx.fill();
+      ctx.strokeStyle = hi;
+      ctx.lineWidth = Math.max(1, lw * 0.45);
+      ctx.beginPath();
+      ctx.moveTo(lx + lh * 0.5, ly - lh / 2 + lw * 0.35);
+      ctx.lineTo(lx + lwid - lh * 0.5, ly - lh / 2 + lw * 0.35);
+      ctx.stroke();
+    }
     ctx.restore();
   }
 
@@ -585,20 +609,14 @@ export class BoardRenderer {
     const g = c.getContext('2d')!;
     const R = c.width / 2;
     const baked = this.assets.get(def.key);
-    const shade = this.assets.get('ball_shade');
     if (style === 0 && baked) {
       g.drawImage(baked, 0, 0, c.width, c.height);
     } else {
-      // procedural skins built from the same HEX truth table
-      const rg = g.createRadialGradient(R * 0.7, R * 0.6, R * 0.1, R, R, R);
-      if (style === 2) {
-        rg.addColorStop(0, def.center);
-        rg.addColorStop(1, shadeHex(def.center, -0.3));
-      } else {
-        rg.addColorStop(0, def.highlight);
-        rg.addColorStop(0.55, def.center);
-        rg.addColorStop(1, shadeHex(def.center, -0.35));
-      }
+      // procedural skins from the same HEX truth table — never darker than center HEX
+      const rg = g.createRadialGradient(R * 0.8, R * 0.7, R * 0.1, R, R * 1.1, R * 1.05);
+      rg.addColorStop(0, style === 2 ? def.center : def.highlight);
+      rg.addColorStop(0.5, def.center);
+      rg.addColorStop(1, def.rim);
       g.fillStyle = rg;
       g.beginPath();
       g.arc(R, R, R * 0.98, 0, Math.PI * 2);
@@ -621,22 +639,23 @@ export class BoardRenderer {
         g.arc(R, R, R * 0.7, 0, Math.PI * 2);
         g.stroke();
       }
-      // lower bounce-light rim
-      g.strokeStyle = hexA(def.rim, 0.85);
+      // lower self-lit rim crescent
+      g.strokeStyle = hexA(def.rim, 0.78);
       g.lineWidth = R * 0.12;
+      g.lineCap = 'round';
       g.beginPath();
-      g.arc(R, R, R * 0.86, Math.PI * 0.2, Math.PI * 0.8);
+      g.arc(R, R, R * 0.84, Math.PI * 0.22, Math.PI * 0.78);
       g.stroke();
-      if (shade && style !== 2) {
-        g.globalCompositeOperation = 'soft-light';
-        g.drawImage(shade, 0, 0, c.width, c.height);
-        g.globalCompositeOperation = 'source-over';
-      }
-      // 11 o'clock crescent highlight
       if (style !== 2) {
-        g.fillStyle = style === 1 ? 'rgba(255,255,255,0.75)' : 'rgba(255,255,255,0.5)';
+        // crisp double highlight at 10:30
+        g.strokeStyle = style === 1 ? 'rgba(255,255,255,0.92)' : 'rgba(255,255,255,0.7)';
+        g.lineWidth = R * 0.26;
         g.beginPath();
-        g.ellipse(R * 0.66, R * 0.56, R * 0.3, R * 0.16, -0.7, 0, Math.PI * 2);
+        g.arc(R, R, R * 0.68, (208 * Math.PI) / 180, (238 * Math.PI) / 180);
+        g.stroke();
+        g.fillStyle = g.strokeStyle;
+        g.beginPath();
+        g.arc(R + Math.cos((190 * Math.PI) / 180) * R * 0.68 - R * 0.04, R + Math.sin((190 * Math.PI) / 180) * R * 0.68 + R * 0.07, R * 0.06, 0, Math.PI * 2);
         g.fill();
       }
     }
@@ -687,13 +706,61 @@ export function roundTubePath(ctx: CanvasRenderingContext2D, x: number, y: numbe
   ctx.closePath();
 }
 
-function shadeHex(hex: string, amt: number): string {
-  const n = parseInt(hex.replace('#', ''), 16);
-  const f = (v: number) => Math.max(0, Math.min(255, Math.round(v + (amt < 0 ? v * amt : (255 - v) * amt))));
-  const r = f((n >> 16) & 255);
-  const g = f((n >> 8) & 255);
-  const b = f(n & 255);
-  return `rgb(${r},${g},${b})`;
+/** body path for the 4 tube skins: 0-2 U-bottom, 3 (pillar) flat bottom with soft corners */
+export function tubeBodyPath(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, style: number): void {
+  if (style !== 3) {
+    const r = w / 2;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineTo(x, y + h - r);
+    ctx.arc(x + r, y + h - r, r, Math.PI, 0, true);
+    ctx.lineTo(x + w, y);
+    return;
+  }
+  const r = w * 0.28;
+  ctx.beginPath();
+  ctx.moveTo(x, y);
+  ctx.lineTo(x, y + h - r);
+  ctx.quadraticCurveTo(x, y + h, x + r, y + h);
+  ctx.lineTo(x + w - r, y + h);
+  ctx.quadraticCurveTo(x + w, y + h, x + w, y + h - r);
+  ctx.lineTo(x + w, y);
 }
+
+/** outline wall width: ~3.2 % of the tube's drawn width (128 px → ~4 px) */
+export function tubeLine(w: number): number {
+  return Math.max(1.6, w * 0.034);
+}
+
+function capsule(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number): void {
+  const r = h / 2;
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.arc(x + w - r, y + r, r, -Math.PI / 2, Math.PI / 2);
+  ctx.lineTo(x + r, y + h);
+  ctx.arc(x + r, y + r, r, Math.PI / 2, (Math.PI * 3) / 2);
+  ctx.closePath();
+}
+
+/** hue-rotate a hex color (tube skin tint) without canvas filters */
+export function hueRotateHex(hex: string, deg: number): string {
+  if (!deg) return hex;
+  const n = parseInt(hex.replace('#', ''), 16);
+  const r = (n >> 16) & 255;
+  const g = (n >> 8) & 255;
+  const b = n & 255;
+  const a = (deg * Math.PI) / 180;
+  const c = Math.cos(a);
+  const s = Math.sin(a);
+  const m = [
+    0.213 + c * 0.787 - s * 0.213, 0.715 - c * 0.715 - s * 0.715, 0.072 - c * 0.072 + s * 0.928,
+    0.213 - c * 0.213 + s * 0.143, 0.715 + c * 0.285 + s * 0.14, 0.072 - c * 0.072 - s * 0.283,
+    0.213 - c * 0.213 - s * 0.787, 0.715 - c * 0.715 + s * 0.715, 0.072 + c * 0.928 + s * 0.072,
+  ];
+  const cl = (v: number) => Math.max(0, Math.min(255, Math.round(v)));
+  return `rgb(${cl(m[0] * r + m[1] * g + m[2] * b)},${cl(m[3] * r + m[4] * g + m[5] * b)},${cl(m[6] * r + m[7] * g + m[8] * b)})`;
+}
+
 
 export const GEOM_REF = GEOMETRY;

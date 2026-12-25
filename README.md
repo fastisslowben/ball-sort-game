@@ -62,7 +62,7 @@ src/systems/       gameController · layoutEngine · noMoveSystem · difficultyA
 src/renderer/      boardRenderer(Canvas 2D, 双层玻璃管) · motion(缓动/分段运动学) · particles(对象池) · assets
 src/ui/            app(首页/局内/HUD/输入状态机/广告与结算流) · modals(全部弹窗 + QA 抽屉) · dom · styles.css
 public/assets/     img/(50 张原创美术) · audio/(14 SFX + 5 语音 + 1 BGM)
-tools/             art_specs.txt(生图提示词) · process_art.py(美术后处理) · gen_audio.mjs(音频合成) · qa_viewports.mjs
+tools/             art_specs.txt(生图提示词) · vector_art.py(V2 矢量背景/试管/糖果球) · process_art.py(美术后处理) · gen_audio.mjs(音频合成) · qa_viewports.mjs
 tests/             9 个 vitest 套件
 ```
 
@@ -70,8 +70,9 @@ tests/             9 个 vitest 套件
 
 | 资产 | 生产方式 |
 | :--- | :--- |
-| 6 张主题背景 / 4 套玻璃管 / 球体明暗底图 / 问号·冰封×2·磁铁·饼干覆盖层 / 木塞·蜡烛·藤蔓·幕布·宝箱·皇冠 / 14 个 UI 图标 / 标题字标 | 本机内置生图工具（grok `image_gen`）按 `tools/art_specs.txt` 全新生成 → `tools/process_art.py` 抠绿、亮度转 Alpha、9-Slice 规格化 |
-| 12(+1) 色球体图集 | 以生成的瓷球明暗图为光照底，按开发规格 §2.1 HEX 真值（中心/左上高光/下缘反光）逐色烘焙 128×128 |
+| 6 张主题背景 / 4 套试管缩略图 / 13 色糖果球（V2 矢量糖果风） | `tools/vector_art.py` 100% 程序化矢量绘制（4× 超采样）：上 65% 零噪点渐变 + 底部 35% 扁平剪影；细描边透明管；`center→rim` 渐变 + 底部亮月牙 + 双白锐利高光（无任何阴影贴图） |
+| 局内试管 / 道具与顶栏图标 | Canvas 矢量路径实时绘制（背板 + 前景细描边双层）；撤回 / 洗牌 / 加管 / 重开 / 设置为内联 SVG 白色粗线图标 |
+| 问号·冰封×2·磁铁·饼干覆盖层 / 木塞·蜡烛·藤蔓·幕布·宝箱·皇冠 / 其余 UI 图标 / 标题字标 | 本机内置生图工具（grok `image_gen`）按 `tools/art_specs.txt` 全新生成 → `tools/process_art.py` 抠绿规格化 |
 | 14 条 SFX | `tools/gen_audio.mjs` 纯算法合成（模态玻璃/钟声分音 + 滤波噪声） |
 | 140 s 舒缓钢琴循环 BGM | 程序化作曲 + 加性钢琴模型 + Schroeder 混响，尾音回卷实现无缝循环 |
 | 5 阶夸奖语音 | 本机 TTS（macOS `say`）生成并经 ffmpeg 修剪/响度归一 |

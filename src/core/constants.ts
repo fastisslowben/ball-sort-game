@@ -299,19 +299,23 @@ export interface ThemeRecipe {
   hud: string; // HUD text color (polarity)
   light: boolean; // light theme => polarity flip + tube inner shade + ball outline
   tubeWall: string;
+  /** outer-edge highlight of the 2D outline tube (V2) */
+  tubeHi: string;
   topScrim?: string;
 }
 export const THEME_RECIPES: ThemeRecipe[] = [
-  { id: 'midnight', name: 'Midnight Sky', image: 'bg_midnight', top: '#130F3A', mid: '#110E37', bottom: '#0E0C33', hud: '#FFFFFF', light: false, tubeWall: '#6F7FA2' },
-  { id: 'charcoal', name: 'Classic Charcoal', image: 'bg_charcoal', top: '#363636', mid: '#363636', bottom: '#363636', hud: '#FFFFFF', light: false, tubeWall: '#919191' },
-  { id: 'mint', name: 'Light Mint', image: 'bg_mint', top: '#57C9A3', mid: '#8FE7C3', bottom: '#1A5047', hud: '#191E2D', light: true, tubeWall: '#1D4B43', topScrim: 'rgba(255,255,255,0.22)' },
-  { id: 'ocean', name: 'Ocean Twilight', image: 'bg_ocean', top: '#28599E', mid: '#164487', bottom: '#0D2142', hud: '#FFFFFF', light: false, tubeWall: '#82B4E8' },
-  { id: 'sunset', name: 'Warm Sunset', image: 'bg_sunset', top: '#D75922', mid: '#DA6A2F', bottom: '#7C2F26', hud: '#FFFFFF', light: false, tubeWall: '#FFE0C2', topScrim: 'rgba(38,14,10,0.42)' },
-  { id: 'aurora', name: 'Aurora Violet', image: 'bg_aurora', top: '#14132E', mid: '#5D52A1', bottom: '#2D275B', hud: '#FFFFFF', light: false, tubeWall: '#A69EE8' },
+  { id: 'midnight', name: 'Midnight Sky', image: 'bg_midnight', top: '#130F3A', mid: '#110E37', bottom: '#0E0C33', hud: '#FFFFFF', light: false, tubeWall: '#7D8DB2', tubeHi: '#99A9CE' },
+  { id: 'charcoal', name: 'Classic Charcoal', image: 'bg_charcoal', top: '#363636', mid: '#363636', bottom: '#363636', hud: '#FFFFFF', light: false, tubeWall: '#9A9A9A', tubeHi: '#B8B8B8' },
+  { id: 'mint', name: 'Light Mint', image: 'bg_mint', top: '#57C9A3', mid: '#8FE7C3', bottom: '#1A5047', hud: '#191E2D', light: true, tubeWall: '#1D4B43', tubeHi: '#3D7A6C', topScrim: 'rgba(255,255,255,0.22)' },
+  { id: 'ocean', name: 'Ocean Twilight', image: 'bg_ocean', top: '#28599E', mid: '#164487', bottom: '#0D2142', hud: '#FFFFFF', light: false, tubeWall: '#82B4E8', tubeHi: '#A8CCF2' },
+  { id: 'sunset', name: 'Warm Sunset', image: 'bg_sunset', top: '#D75922', mid: '#E8853F', bottom: '#7C2F26', hud: '#FFFFFF', light: false, tubeWall: '#FFE0C2', tubeHi: '#FFF1E2', topScrim: 'rgba(38,14,10,0.42)' },
+  { id: 'aurora', name: 'Aurora Violet', image: 'bg_aurora', top: '#14132E', mid: '#5D52A1', bottom: '#2D275B', hud: '#FFFFFF', light: false, tubeWall: '#A69EE8', tubeHi: '#C4BEF3' },
 ];
 
-export const LIGHT_THEME_TUBE_SHADE = 'rgba(18, 28, 48, 0.14)';
-export const LIGHT_THEME_BALL_OUTLINE = 'rgba(20, 28, 44, 0.32)';
+/** V2 tube back-plate (behind balls): dark themes / light mint theme */
+export const DARK_THEME_TUBE_SHADE = 'rgba(12, 10, 42, 0.28)';
+export const LIGHT_THEME_TUBE_SHADE = 'rgba(18, 36, 48, 0.14)';
+export const LIGHT_THEME_BALL_OUTLINE = 'rgba(15, 30, 45, 0.24)';
 
 export const SCRIM = { light: 'rgba(10, 8, 30, 0.45)', modal: 'rgba(10, 8, 30, 0.72)', celebrate: 'rgba(10, 8, 30, 0.85)' };
 

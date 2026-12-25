@@ -6,7 +6,7 @@ export const IMG_BASE = './assets/img/';
 export const IMAGE_KEYS = [
   'bg_midnight', 'bg_charcoal', 'bg_mint', 'bg_ocean', 'bg_sunset', 'bg_aurora',
   'tube_crystal', 'tube_frosted', 'tube_flask', 'tube_pillar',
-  'ball_shade', 'ov_question', 'ov_ice1', 'ov_ice2', 'ov_magnet', 'ov_cookie',
+  'ov_question', 'ov_ice1', 'ov_ice2', 'ov_magnet', 'ov_cookie',
   'deco_cork', 'deco_candle', 'deco_vine', 'deco_curtain', 'deco_chest', 'deco_crown',
   'icon_undo', 'icon_shuffle', 'icon_addtube', 'icon_skip', 'icon_settings', 'icon_restart', 'icon_coin', 'icon_star',
   'icon_ad', 'icon_home', 'icon_wheel', 'icon_calendar', 'icon_trophy', 'icon_palette', 'logo',

@@ -1,6 +1,7 @@
-// Tiny DOM helpers + 5-layer 3D candy buttons with a global 150 ms click throttle.
+// Tiny DOM helpers + V2 soft-candy 3D buttons (with top-left gloss bean) with a global 150 ms click throttle.
 import { TIMING } from '../core/constants';
 import { imgUrl } from '../renderer/assets';
+import { VECTOR_ICONS } from './vectorIcons';
 
 type Attrs = Record<string, string | number | boolean | ((e: Event) => void) | undefined>;
 
@@ -19,7 +20,7 @@ export function h<K extends keyof HTMLElementTagNameMap>(tag: K, attrs: Attrs = 
 }
 
 export function icon(key: string, cls = 'icon'): HTMLImageElement {
-  const img = h('img', { class: cls, src: imgUrl(key), alt: '', draggable: 'false' });
+  const img = h('img', { class: cls, src: VECTOR_ICONS[key] ?? imgUrl(key), alt: '', draggable: 'false' });
   return img;
 }
 

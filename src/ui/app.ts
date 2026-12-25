@@ -319,7 +319,6 @@ export class App {
     }
     cards.push(card('icon_addtube', 'Mode Lab', '6/8 tall tubes · 7 twists', () => M.labModal(this), false, 'lab'));
     const grid = h('div', { class: 'cards' }, ...cards);
-    if (cards.length % 2 === 1) (cards[cards.length - 1] as HTMLElement).style.gridColumn = '1 / span 2'; // re-center odd entry
     const play = btn3d('green', [`▶ LEVEL ${s.level}`], () => this.startMain(), 'cta', { 'data-qa': 'play' });
     const daily = DailyCalendar.isUnlocked(s) || this.qaUnlockAll ? btn3d('purple', [icon('icon_calendar', 'icon'), 'DAILY CHALLENGE'], () => M.calendarModal(this), 'daily', { 'data-qa': 'daily' }) : null;
     if (daily) (daily.querySelector('img') as HTMLElement).setAttribute('style', 'width:1.4em;height:1.4em');

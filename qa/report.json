@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:46:23.007Z",
+  "generatedAt": "2026-12-25T06:44:49.412Z",
   "viewports": [
     {
       "viewport": "360x640",
@@ -552,43 +552,43 @@
             "ev": "commit"
           },
           {
-            "t": 0,
+            "t": 1,
             "ev": "pipe_clk"
           },
           {
-            "t": 221,
+            "t": 225,
             "ev": "land:0"
           },
           {
-            "t": 272,
+            "t": 267,
             "ev": "land:1"
           },
           {
-            "t": 313,
+            "t": 317,
             "ev": "land:2"
           },
           {
-            "t": 313,
+            "t": 317,
             "ev": "release"
           },
           {
-            "t": 313,
+            "t": 317,
             "ev": "pipe_success"
           },
           {
-            "t": 672,
+            "t": 675,
             "ev": "contact:EFFECT_stopper"
           },
           {
-            "t": 672,
+            "t": 676,
             "ev": "praise:Good!"
           },
           {
-            "t": 713,
+            "t": 717,
             "ev": "voice:01_good"
           },
           {
-            "t": 1713,
+            "t": 1716,
             "ev": "win"
           }
         ],
@@ -610,39 +610,39 @@
         "autoWin": {
           "timeline": [
             {
-              "t": 318,
-              "ev": "land:2"
-            },
-            {
-              "t": 318,
-              "ev": "release"
-            },
-            {
-              "t": 318,
+              "t": 317,
               "ev": "pipe_success"
             },
             {
-              "t": 351,
-              "ev": "voice:06_perfect"
-            },
-            {
-              "t": 676,
+              "t": 326,
               "ev": "contact:EFFECT_stopper"
             },
             {
-              "t": 676,
+              "t": 326,
               "ev": "praise:Perfect!"
             },
             {
-              "t": 718,
+              "t": 359,
               "ev": "voice:06_perfect"
             },
             {
-              "t": 1718,
+              "t": 674,
+              "ev": "contact:EFFECT_stopper"
+            },
+            {
+              "t": 674,
+              "ev": "praise:Perfect!"
+            },
+            {
+              "t": 717,
+              "ev": "voice:06_perfect"
+            },
+            {
+              "t": 1717,
               "ev": "win"
             }
           ],
-          "maxFrameMs": 1.9187805183272288,
+          "maxFrameMs": 0.28965620555274835,
           "pools": {
             "confetti": 120,
             "sparkle": 0,
@@ -666,7 +666,7 @@
               "kind": "rewarded",
               "placement": "add_tube",
               "outcome": "Granted",
-              "t": 1798073230190
+              "t": 1798181136592
             }
           ]
         },
@@ -686,7 +686,7 @@
         },
         "images": {
           "failed": [],
-          "loaded": 50,
+          "loaded": 49,
           "broken": []
         },
         "audio": {
@@ -1253,7 +1253,7 @@
             "ev": "pipe_clk"
           },
           {
-            "t": 222,
+            "t": 220,
             "ev": "land:0"
           },
           {
@@ -1261,31 +1261,31 @@
             "ev": "land:1"
           },
           {
-            "t": 314,
+            "t": 322,
             "ev": "land:2"
           },
           {
-            "t": 314,
+            "t": 322,
             "ev": "release"
           },
           {
-            "t": 314,
+            "t": 322,
             "ev": "pipe_success"
           },
           {
-            "t": 682,
+            "t": 671,
             "ev": "contact:EFFECT_stopper"
           },
           {
-            "t": 682,
+            "t": 671,
             "ev": "praise:Good!"
           },
           {
-            "t": 721,
+            "t": 718,
             "ev": "voice:01_good"
           },
           {
-            "t": 1715,
+            "t": 1718,
             "ev": "win"
           }
         ],
@@ -1307,27 +1307,27 @@
         "autoWin": {
           "timeline": [
             {
-              "t": 324,
+              "t": 312,
               "ev": "pipe_success"
             },
             {
-              "t": 349,
+              "t": 346,
               "ev": "contact:EFFECT_stopper"
             },
             {
-              "t": 349,
+              "t": 347,
               "ev": "praise:Perfect!"
             },
             {
-              "t": 375,
+              "t": 383,
               "ev": "voice:06_perfect"
             },
             {
-              "t": 675,
+              "t": 671,
               "ev": "contact:EFFECT_stopper"
             },
             {
-              "t": 675,
+              "t": 671,
               "ev": "praise:Perfect!"
             },
             {
@@ -1335,11 +1335,11 @@
               "ev": "voice:06_perfect"
             },
             {
-              "t": 1725,
+              "t": 1723,
               "ev": "win"
             }
           ],
-          "maxFrameMs": 1.0306061845055714,
+          "maxFrameMs": 0.6242052145123944,
           "pools": {
             "confetti": 120,
             "sparkle": 0,
@@ -1363,7 +1363,7 @@
               "kind": "rewarded",
               "placement": "add_tube",
               "outcome": "Granted",
-              "t": 1798073290083
+              "t": 1798181192883
             }
           ]
         },
@@ -1388,7 +1388,7 @@
               "point": "show_beforenext",
               "ok": false,
               "reason": "newbie_protect",
-              "t": 1798073305466
+              "t": 1798181207115
             }
           },
           "lv6": {
@@ -1397,7 +1397,7 @@
               "point": "show_beforenext",
               "ok": true,
               "reason": null,
-              "t": 1798073318626
+              "t": 1798181219563
             }
           },
           "lv7": {
@@ -1406,7 +1406,7 @@
               "point": "show_beforenext",
               "ok": false,
               "reason": "show_gap_s",
-              "t": 1798073331285
+              "t": 1798181231408
             }
           },
           "lv8": {
@@ -1415,7 +1415,7 @@
               "point": "show_beforenext",
               "ok": true,
               "reason": null,
-              "t": 1798073405510
+              "t": 1798181305459
             }
           },
           "rvOfftime": {
@@ -1424,13 +1424,13 @@
               "point": "show_beforenext",
               "ok": false,
               "reason": "rv_offtime",
-              "t": 1798073509508
+              "t": 1798181408417
             }
           }
         },
         "images": {
           "failed": [],
-          "loaded": 50,
+          "loaded": 49,
           "broken": []
         },
         "audio": {
@@ -1997,23 +1997,23 @@
             "ev": "pipe_clk"
           },
           {
-            "t": 229,
+            "t": 225,
             "ev": "land:0"
           },
           {
-            "t": 268,
+            "t": 267,
             "ev": "land:1"
           },
           {
-            "t": 315,
+            "t": 317,
             "ev": "land:2"
           },
           {
-            "t": 315,
+            "t": 317,
             "ev": "release"
           },
           {
-            "t": 315,
+            "t": 317,
             "ev": "pipe_success"
           },
           {
@@ -2025,11 +2025,11 @@
             "ev": "praise:Good!"
           },
           {
-            "t": 717,
+            "t": 711,
             "ev": "voice:01_good"
           },
           {
-            "t": 1711,
+            "t": 1717,
             "ev": "win"
           }
         ],
@@ -2051,39 +2051,39 @@
         "autoWin": {
           "timeline": [
             {
-              "t": 329,
+              "t": 313,
               "ev": "pipe_success"
             },
             {
-              "t": 329,
+              "t": 357,
               "ev": "contact:EFFECT_stopper"
             },
             {
-              "t": 329,
+              "t": 357,
               "ev": "praise:Perfect!"
             },
             {
-              "t": 367,
+              "t": 391,
               "ev": "voice:06_perfect"
             },
             {
-              "t": 673,
+              "t": 681,
               "ev": "contact:EFFECT_stopper"
             },
             {
-              "t": 673,
+              "t": 681,
               "ev": "praise:Perfect!"
             },
             {
-              "t": 728,
+              "t": 716,
               "ev": "voice:06_perfect"
             },
             {
-              "t": 1713,
+              "t": 1717,
               "ev": "win"
             }
           ],
-          "maxFrameMs": 1.0727735935564493,
+          "maxFrameMs": 0.7218684330516041,
           "pools": {
             "confetti": 120,
             "sparkle": 0,
@@ -2107,7 +2107,7 @@
               "kind": "rewarded",
               "placement": "add_tube",
               "outcome": "Granted",
-              "t": 1798073408357
+              "t": 1798181305656
             }
           ]
         },
@@ -2127,7 +2127,7 @@
         },
         "images": {
           "failed": [],
-          "loaded": 50,
+          "loaded": 49,
           "broken": []
         },
         "audio": {
@@ -2197,7 +2197,7 @@
           "point": "show_beforenext",
           "ok": false,
           "reason": "newbie_protect",
-          "t": 1798073305466
+          "t": 1798181207115
         }
       },
       "lv6": {
@@ -2206,7 +2206,7 @@
           "point": "show_beforenext",
           "ok": true,
           "reason": null,
-          "t": 1798073318626
+          "t": 1798181219563
         }
       },
       "lv7": {
@@ -2215,7 +2215,7 @@
           "point": "show_beforenext",
           "ok": false,
           "reason": "show_gap_s",
-          "t": 1798073331285
+          "t": 1798181231408
         }
       },
       "lv8": {
@@ -2224,7 +2224,7 @@
           "point": "show_beforenext",
           "ok": true,
           "reason": null,
-          "t": 1798073405510
+          "t": 1798181305459
         }
       },
       "rvOfftime": {
@@ -2233,7 +2233,7 @@
           "point": "show_beforenext",
           "ok": false,
           "reason": "rv_offtime",
-          "t": 1798073509508
+          "t": 1798181408417
         }
       }
     },

@@ -1,11 +1,10 @@
 """Turn the original grok image_gen outputs (tools/art_raw, prompts in tools/art_specs.txt)
 into game-ready assets in public/assets/img.
 
- - 6 theme backgrounds        -> 1080x1920 WEBP (center softened, no high-contrast spots)
- - 4 glass tube skins         -> 256x968 PNG, white glass on transparent (luminance -> alpha)
- - 12 color ball sprites      -> 128x128 PNG, baked from the generated porcelain shading
-                                 + the exact dev-spec HEX table (center / highlight / rim)
  - overlays / decorations / icons / logo -> chroma-keyed transparent PNG
+ - V2: backgrounds, tube skins and the 13 candy balls are NOT raster-sourced any more; they are
+   drawn procedurally by tools/vector_art.py (run first by this script). The legacy
+   backgrounds() / tubes() / balls() helpers below are kept for reference only.
 Usage: python3 tools/process_art.py
 """
 import os
@@ -155,7 +154,8 @@ def keyed():
 
 
 if __name__ == '__main__':
-    backgrounds()
-    tubes()
-    balls()
+    # V2: backgrounds / tubes / balls are pure procedural vectors (tools/vector_art.py);
+    # only overlays, decorations, icons and the logo still come from the keyed raw art.
+    import vector_art
+    vector_art.main()
     keyed()
